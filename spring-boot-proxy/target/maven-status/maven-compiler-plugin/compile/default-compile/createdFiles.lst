@@ -1,0 +1,4 @@
+com/example/demo/controller/DocumentController.class
+com/example/demo/repository/DocumentRepository.class
+com/example/demo/entity/Document.class
+com/example/docproxy/DocProxyApplication.class

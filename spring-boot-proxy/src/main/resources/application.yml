@@ -1,0 +1,29 @@
+server:
+  port: 8081
+  # Принудительно включаем UTF-8 для веб-сервера Tomcat
+  servlet:
+    encoding:
+      charset: UTF-8
+      force: true
+      enabled: true
+
+spring:
+  application:
+    name: doc-proxy
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://doc_postgres:5432/docs_db?charSet=UTF-8&characterEncoding=UTF-8}
+    username: ${SPRING_DATASOURCE_USERNAME:postgres}
+    password: ${SPRING_DATASOURCE_PASSWORD:doc_password}
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        connection:
+          charSet: UTF-8
+          characterEncoding: UTF-8
+
+lsfusion:
+  url: ${LSFUSION_URL:http://doc_lsfusion:8080}

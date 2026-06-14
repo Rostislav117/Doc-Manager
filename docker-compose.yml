@@ -1,0 +1,57 @@
+services:
+  postgres-db:
+    image: postgres:16-alpine
+    container_name: doc_postgres
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: doc_password
+      POSTGRES_DB: docs_db
+      # === ОФИЦИАЛЬНЫЙ СПОСОБ ВКЛЮЧЕНИЯ UTF-8 В POSTGRES DOCKER ===
+      LANG: ru_RU.utf8
+      POSTGRES_INITDB_ARGS: "--encoding=UTF-8 --lc-collate=C --lc-ctype=C"
+    ports:
+      - "5433:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d docs_db"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  # 2. Платформа lsFusion
+  lsfusion-app:
+    image: lsfusion/server:latest
+    container_name: doc_lsfusion
+    depends_on:
+      postgres-db:
+        condition: service_healthy
+    ports:
+      - "8080:8080"
+    environment:
+      - DB_SERVER=postgres-db
+      - DB_DATABASE=docs_db
+      - DB_PASSWORD=doc_password
+      - SHOW_CLIENT=true # <--- Включаем встроенный веб-интерфейс
+    volumes:
+      - ./lsfusion-app/src:/var/lib/lsfusion/workspace
+
+  # 3. Spring Boot REST Proxy
+  spring-boot-proxy:
+    build:
+      context: ./spring-boot-proxy
+      dockerfile: Dockerfile
+    container_name: doc_spring_proxy
+    depends_on:
+      postgres-db:
+        condition: service_healthy
+    ports:
+      - "8081:8081"
+    environment:
+      - SPRING_DATASOURCE_URL=jdbc:postgresql://postgres-db:5432/docs_db
+      - SPRING_DATASOURCE_USERNAME=postgres
+      - SPRING_DATASOURCE_PASSWORD=doc_password
+      - LSFUSION_URL=http://lsfusion-app:8080
+
+volumes:
+  pgdata:

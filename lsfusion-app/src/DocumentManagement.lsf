@@ -1,0 +1,77 @@
+MODULE DocumentManagement;
+
+// 1. Описываем сущность "Документ"
+CLASS Document 'Документ';
+
+// 2. Добавляем простые свойства для документа
+number 'Номер' = DATA STRING[50] (Document) IN base;
+date 'Дата' = DATA DATE (Document) IN base;
+note 'Примечание' = DATA STRING[250] (Document);
+
+// 3. Создаем перечисление (Enum) для статусов документа
+CLASS DocumentStatus 'Статус документа' {
+    draft 'Черновик',
+    signed 'Подписан',
+    archived 'В архиве'
+}
+// Свойство, которое хранит статус для каждого документа
+status 'Статус' = DATA DocumentStatus (Document);
+
+// 4. Описываем контрагентов (с кем подписываем документ)
+CLASS Counterparty 'Контрагент';
+name 'Наименование' = DATA STRING[100] (Counterparty) IN base;
+
+// Связываем документ с контрагентом (у одного документа один контрагент)
+counterparty 'Контрагент' = DATA Counterparty (Document);
+nameCounterparty 'Контрагент' (Document d) = name(counterparty(d));
+
+// 5. Автоматически сгенерируем стандартный интерфейс для проверки
+FORM documents 'Список документов'
+    OBJECTS d = Document
+PROPERTIES(d) number, date, note, nameStatus = name(status(d)), nameCounterparty, NEW, DELETE
+;
+
+NAVIGATOR {
+    NEW documents; // Добавляем форму в главное меню lsFusion
+}
+
+DESIGN documents {
+    // Делаем форму стартовой при входе в систему
+    REMOVE currentNavigator;
+}
+
+// === ИНТЕГРАЦИЯ С SPRING BOOT PROXY ===
+
+// Настраиваем подключение к правильной базе данных PostgreSQL (docs_db)
+dbProxyString() = 'jdbc:postgresql://doc_postgres:5432/docs_db?charSet=UTF-8&characterEncoding=UTF-8';
+dbProxyUser() = 'postgres';
+dbProxyPassword() = 'doc_password';
+
+// Действие, которое берет данные созданного документа и отправляет в прокси
+exportDocumentToProxy (Document d) {
+    NEWSESSION {
+        // Выполняем прямой SQL-запрос во внешнюю базу данных docs_db
+        EXTERNAL SQL dbProxyString()
+        USER dbProxyUser()
+        PASSWORD dbProxyPassword()
+        EXEC 'INSERT INTO documentmanagement_document (number_document, date_document, note_document) VALUES ($1, $2, $3)'
+        PARAMS number(d), date(d), note(d);
+    }
+}
+
+// Автоматический триггер: срабатывает в момент сохранения (COMMIT) нового документа в lsFusion
+WHEN SET(Document d IS Document) DO {
+    exportDocumentToProxy(d);
+}
+
+// === АВТО-СОЗДАНИЕ ДОКУМЕНТА ПРИ СТАРТЕ СИСТЕМЫ ===
+onStarted() + {
+    NEWSESSION {
+        NEW newDoc = Document {
+            number(newDoc) <- 'LFS-AUTO-001';
+            date(newDoc) <- currentDate();
+            note(newDoc) <- 'Документ создан автоматически системой lsFusion при запуске!';
+            APPLY; // Сохраняем. В этот момент сработает триггер WHEN SET и отправит данные в прокси
+        }
+    }
+}
