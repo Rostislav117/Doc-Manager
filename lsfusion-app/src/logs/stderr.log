@@ -1,0 +1,82 @@
+14 Jun 2026 17:37:24,119 ERROR StartLogger - Exception while starting logics instance: [error]:
+	DocumentManagement.lsf:1:1 mismatched input 'REQUIRE' expecting 'MODULE'
+
+14 Jun 2026 17:39:42,338 ERROR StartLogger - Exception while starting logics instance: [error]:
+	DocumentManagement:33:52 mismatched input '(' expecting ';'
+[error]:
+	DocumentManagement:57:9 missing 'EXEC' at 'USER'
+[error]:
+	DocumentManagement:57:25 mismatched input '(' expecting ';'
+[error]:
+	DocumentManagement:59:9 missing ';' at 'EXEC'
+[error]:
+	DocumentManagement:59:14 mismatched input ''INSERT INTO documentmanagement_document (number_document, date_document, note_document) VALUES ($1, $2, $3)'' expecting ID
+[error]:
+	DocumentManagement:60:25 mismatched input ',' expecting ';'
+[error]:
+	DocumentManagement:60:34 mismatched input ',' expecting ';'
+
+14 Jun 2026 17:40:16,573 ERROR StartLogger - Exception while starting logics instance: [error]:
+	DocumentManagement:33:52 mismatched input '(' expecting ';'
+[error]:
+	DocumentManagement:57:9 missing 'EXEC' at 'USER'
+[error]:
+	DocumentManagement:57:25 mismatched input '(' expecting ';'
+[error]:
+	DocumentManagement:59:9 missing ';' at 'EXEC'
+[error]:
+	DocumentManagement:59:14 mismatched input ''INSERT INTO documentmanagement_document (number_document, date_document, note_document) VALUES ($1, $2, $3)'' expecting ID
+[error]:
+	DocumentManagement:60:25 mismatched input ',' expecting ';'
+[error]:
+	DocumentManagement:60:34 mismatched input ',' expecting ';'
+
+14 Jun 2026 17:41:56,545 ERROR StartLogger - Exception while starting logics instance: [error]:
+	DocumentManagement:33:52 mismatched input '(' expecting ';'
+
+14 Jun 2026 17:43:39,021 ERROR StartLogger - Exception while starting logics instance: [error]:
+	DocumentManagement:33:52 mismatched input '(' expecting ';'
+[error]:
+	DocumentManagement:69:20 mismatched input 'SELECT' expecting ')'
+[error]:
+	DocumentManagement:69:36 missing '(' at 'doc'
+[error]:
+	DocumentManagement:69:40 mismatched input 'WHERE' expecting ')'
+[error]:
+	DocumentManagement:69:58 mismatched input '==' expecting ';'
+
+14 Jun 2026 17:46:06,358 ERROR StartLogger - Exception while starting logics instance: [error]:
+	DocumentManagement:33:52 mismatched input '(' expecting ';'
+[error]:
+	DocumentManagement:50:100 mismatched input ';' expecting 'WHEN'
+
+14 Jun 2026 17:46:36,583 ERROR StartLogger - Exception while starting logics instance: [error]:
+	DocumentManagement:33:52 mismatched input '(' expecting ';'
+[error]:
+	DocumentManagement:50:100 mismatched input ';' expecting 'WHEN'
+
+14 Jun 2026 17:48:34,210 ERROR StartLogger - Exception while starting logics instance: [error]:
+	DocumentManagement:33:52 mismatched input '(' expecting ';'
+
+14 Jun 2026 17:51:14,048 ERROR StartLogger - Exception while starting logics instance: [error]:
+	DocumentManagement:34:61 mismatched input '(' expecting ';'
+
+14 Jun 2026 17:54:34,043 ERROR StartLogger - Exception while starting logics instance: [error]:
+	DocumentManagement:46:28 component 'currentNavigator' is not found
+Subsequent errors (if any) could not be found.
+14 Jun 2026 17:56:22,456 ERROR StartLogger - Exception while starting logics instance: [error]:
+	DocumentManagement:44:15 no viable alternative at input ';'
+
+14 Jun 2026 17:57:24,695 ERROR StartLogger - Exception while starting logics instance: [error]:
+	DocumentManagement:68:42 property or action 'currentDate[]' is not found
+Subsequent errors (if any) could not be found.
+14 Jun 2026 17:58:57,630 ERROR StartLogger - Exception while starting logics instance: [error]:
+	DocumentManagement:68:40 parameter 'currentDate' is not found
+Subsequent errors (if any) could not be found.
+14 Jun 2026 17:59:27,641 ERROR StartLogger - Exception while starting logics instance: [error]:
+	DocumentManagement:73:2 action 'onStarted[]' is not found
+Subsequent errors (if any) could not be found.
+14 Jun 2026 19:26:36,968 ERROR SystemLogger - Failed to initialize tess4j. Add tess4j jar to classpath.
+14 Jun 2026 19:51:45,154 ERROR SystemLogger - Failed to initialize tess4j. Add tess4j jar to classpath.
+14 Jun 2026 20:01:26,327 ERROR SystemLogger - Failed to initialize tess4j. Add tess4j jar to classpath.
+14 Jun 2026 20:02:47,791 ERROR SystemLogger - Failed to initialize tess4j. Add tess4j jar to classpath.

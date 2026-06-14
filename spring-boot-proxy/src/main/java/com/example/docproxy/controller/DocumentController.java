@@ -17,7 +17,6 @@ public class DocumentController {
     public DocumentController(DocumentRepository documentRepository) {
         this.documentRepository = documentRepository;
     }
-
     @GetMapping
     public List<Document> getAllDocuments() {
         return documentRepository.findAll();

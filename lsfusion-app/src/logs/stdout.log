@@ -1,0 +1,1116 @@
+14 Jun 2026 17:37:19,895  INFO StartLogger - Server is starting...
+14 Jun 2026 17:37:20,368  INFO StartLogger - Current version: 6.2 (373)
+14 Jun 2026 17:37:20,370  INFO StartLogger - Java version: 21.0.11
+14 Jun 2026 17:37:20,370  INFO StartLogger - Class path: .:./*:../server.jar
+14 Jun 2026 17:37:20,395  INFO StartLogger - JVM arguments: []
+14 Jun 2026 17:37:22,074  INFO StartLogger - Logics instance is starting...
+14 Jun 2026 17:37:22,125  INFO StartLogger - Initializing BusinessLogics
+14 Jun 2026 17:37:22,136  INFO StartLogger - Initializing string literals data
+14 Jun 2026 17:37:22,137  INFO StartLogger - Initializing localizer
+14 Jun 2026 17:37:22,137  INFO StartLogger - Creating modules
+14 Jun 2026 17:37:23,290  INFO StartLogger - Initializing dependencies
+14 Jun 2026 17:37:24,125  INFO StartLogger - Error starting server, server will be stopped
+14 Jun 2026 17:37:24,125  INFO StartLogger - Server is stopping...
+14 Jun 2026 17:37:24,126  INFO StartLogger - Logics instance is stopping...
+14 Jun 2026 17:37:24,127  INFO StartLogger - Logics instance has stopped...
+14 Jun 2026 17:37:24,130  INFO StartLogger - Server has stopped...
+14 Jun 2026 17:39:33,438  INFO StartLogger - Server is starting...
+14 Jun 2026 17:39:33,697  INFO StartLogger - Current version: 6.2 (373)
+14 Jun 2026 17:39:33,699  INFO StartLogger - Java version: 21.0.11
+14 Jun 2026 17:39:33,699  INFO StartLogger - Class path: .:./*:../server.jar
+14 Jun 2026 17:39:33,722  INFO StartLogger - JVM arguments: []
+14 Jun 2026 17:39:35,787  INFO StartLogger - Logics instance is starting...
+14 Jun 2026 17:39:35,901  INFO StartLogger - Initializing BusinessLogics
+14 Jun 2026 17:39:35,998  INFO StartLogger - Initializing localizer
+14 Jun 2026 17:39:35,998  INFO StartLogger - Initializing string literals data
+14 Jun 2026 17:39:35,998  INFO StartLogger - Creating modules
+14 Jun 2026 17:39:41,331  INFO StartLogger - Initializing dependencies
+14 Jun 2026 17:39:41,571  INFO StartLogger - Initializing modules order
+14 Jun 2026 17:39:41,574  INFO StartLogger - Initializing metacodes and classes
+14 Jun 2026 17:39:42,350  INFO StartLogger - Error starting server, server will be stopped
+14 Jun 2026 17:39:42,351  INFO StartLogger - Server is stopping...
+14 Jun 2026 17:39:42,352  INFO StartLogger - Logics instance is stopping...
+14 Jun 2026 17:39:42,353  INFO StartLogger - Logics instance has stopped...
+14 Jun 2026 17:39:42,356  INFO StartLogger - Server has stopped...
+14 Jun 2026 17:40:12,683  INFO StartLogger - Server is starting...
+14 Jun 2026 17:40:12,828  INFO StartLogger - Current version: 6.2 (373)
+14 Jun 2026 17:40:12,829  INFO StartLogger - Java version: 21.0.11
+14 Jun 2026 17:40:12,830  INFO StartLogger - Class path: .:./*:../server.jar
+14 Jun 2026 17:40:12,839  INFO StartLogger - JVM arguments: []
+14 Jun 2026 17:40:14,064  INFO StartLogger - Logics instance is starting...
+14 Jun 2026 17:40:14,087  INFO StartLogger - Initializing BusinessLogics
+14 Jun 2026 17:40:14,099  INFO StartLogger - Initializing string literals data
+14 Jun 2026 17:40:14,099  INFO StartLogger - Initializing localizer
+14 Jun 2026 17:40:14,100  INFO StartLogger - Creating modules
+14 Jun 2026 17:40:15,093  INFO StartLogger - Initializing dependencies
+14 Jun 2026 17:40:15,452  INFO StartLogger - Initializing modules order
+14 Jun 2026 17:40:15,463  INFO StartLogger - Initializing metacodes and classes
+14 Jun 2026 17:40:16,580  INFO StartLogger - Error starting server, server will be stopped
+14 Jun 2026 17:40:16,582  INFO StartLogger - Server is stopping...
+14 Jun 2026 17:40:16,583  INFO StartLogger - Logics instance is stopping...
+14 Jun 2026 17:40:16,586  INFO StartLogger - Logics instance has stopped...
+14 Jun 2026 17:40:16,587  INFO StartLogger - Server has stopped...
+14 Jun 2026 17:41:53,697  INFO StartLogger - Server is starting...
+14 Jun 2026 17:41:53,872  INFO StartLogger - Current version: 6.2 (373)
+14 Jun 2026 17:41:53,875  INFO StartLogger - Java version: 21.0.11
+14 Jun 2026 17:41:53,876  INFO StartLogger - Class path: .:./*:../server.jar
+14 Jun 2026 17:41:53,889  INFO StartLogger - JVM arguments: []
+14 Jun 2026 17:41:54,744  INFO StartLogger - Logics instance is starting...
+14 Jun 2026 17:41:54,777  INFO StartLogger - Initializing BusinessLogics
+14 Jun 2026 17:41:54,809  INFO StartLogger - Initializing string literals data
+14 Jun 2026 17:41:54,809  INFO StartLogger - Initializing localizer
+14 Jun 2026 17:41:54,809  INFO StartLogger - Creating modules
+14 Jun 2026 17:41:55,766  INFO StartLogger - Initializing dependencies
+14 Jun 2026 17:41:56,019  INFO StartLogger - Initializing modules order
+14 Jun 2026 17:41:56,021  INFO StartLogger - Initializing metacodes and classes
+14 Jun 2026 17:41:56,548  INFO StartLogger - Error starting server, server will be stopped
+14 Jun 2026 17:41:56,549  INFO StartLogger - Server is stopping...
+14 Jun 2026 17:41:56,549  INFO StartLogger - Logics instance is stopping...
+14 Jun 2026 17:41:56,550  INFO StartLogger - Logics instance has stopped...
+14 Jun 2026 17:41:56,552  INFO StartLogger - Server has stopped...
+14 Jun 2026 17:43:37,266  INFO StartLogger - Server is starting...
+14 Jun 2026 17:43:37,376  INFO StartLogger - Current version: 6.2 (373)
+14 Jun 2026 17:43:37,379  INFO StartLogger - Java version: 21.0.11
+14 Jun 2026 17:43:37,379  INFO StartLogger - Class path: .:./*:../server.jar
+14 Jun 2026 17:43:37,388  INFO StartLogger - JVM arguments: []
+14 Jun 2026 17:43:37,992  INFO StartLogger - Logics instance is starting...
+14 Jun 2026 17:43:38,024  INFO StartLogger - Initializing BusinessLogics
+14 Jun 2026 17:43:38,047  INFO StartLogger - Creating modules
+14 Jun 2026 17:43:38,047  INFO StartLogger - Initializing string literals data
+14 Jun 2026 17:43:38,047  INFO StartLogger - Initializing localizer
+14 Jun 2026 17:43:38,595  INFO StartLogger - Initializing dependencies
+14 Jun 2026 17:43:38,705  INFO StartLogger - Initializing modules order
+14 Jun 2026 17:43:38,706  INFO StartLogger - Initializing metacodes and classes
+14 Jun 2026 17:43:39,024  INFO StartLogger - Error starting server, server will be stopped
+14 Jun 2026 17:43:39,025  INFO StartLogger - Server is stopping...
+14 Jun 2026 17:43:39,025  INFO StartLogger - Logics instance is stopping...
+14 Jun 2026 17:43:39,025  INFO StartLogger - Logics instance has stopped...
+14 Jun 2026 17:43:39,026  INFO StartLogger - Server has stopped...
+14 Jun 2026 17:46:03,852  INFO StartLogger - Server is starting...
+14 Jun 2026 17:46:03,923  INFO StartLogger - Current version: 6.2 (373)
+14 Jun 2026 17:46:03,927  INFO StartLogger - Java version: 21.0.11
+14 Jun 2026 17:46:03,931  INFO StartLogger - Class path: .:./*:../server.jar
+14 Jun 2026 17:46:03,935  INFO StartLogger - JVM arguments: []
+14 Jun 2026 17:46:04,583  INFO StartLogger - Logics instance is starting...
+14 Jun 2026 17:46:04,627  INFO StartLogger - Initializing BusinessLogics
+14 Jun 2026 17:46:04,645  INFO StartLogger - Initializing string literals data
+14 Jun 2026 17:46:04,645  INFO StartLogger - Initializing localizer
+14 Jun 2026 17:46:04,646  INFO StartLogger - Creating modules
+14 Jun 2026 17:46:05,726  INFO StartLogger - Initializing dependencies
+14 Jun 2026 17:46:05,871  INFO StartLogger - Initializing modules order
+14 Jun 2026 17:46:05,876  INFO StartLogger - Initializing metacodes and classes
+14 Jun 2026 17:46:06,362  INFO StartLogger - Error starting server, server will be stopped
+14 Jun 2026 17:46:06,363  INFO StartLogger - Server is stopping...
+14 Jun 2026 17:46:06,363  INFO StartLogger - Logics instance is stopping...
+14 Jun 2026 17:46:06,364  INFO StartLogger - Logics instance has stopped...
+14 Jun 2026 17:46:06,366  INFO StartLogger - Server has stopped...
+14 Jun 2026 17:46:34,225  INFO StartLogger - Server is starting...
+14 Jun 2026 17:46:34,435  INFO StartLogger - Current version: 6.2 (373)
+14 Jun 2026 17:46:34,436  INFO StartLogger - Java version: 21.0.11
+14 Jun 2026 17:46:34,437  INFO StartLogger - Class path: .:./*:../server.jar
+14 Jun 2026 17:46:34,446  INFO StartLogger - JVM arguments: []
+14 Jun 2026 17:46:35,251  INFO StartLogger - Logics instance is starting...
+14 Jun 2026 17:46:35,335  INFO StartLogger - Initializing BusinessLogics
+14 Jun 2026 17:46:35,359  INFO StartLogger - Creating modules
+14 Jun 2026 17:46:35,359  INFO StartLogger - Initializing string literals data
+14 Jun 2026 17:46:35,359  INFO StartLogger - Initializing localizer
+14 Jun 2026 17:46:35,939  INFO StartLogger - Initializing dependencies
+14 Jun 2026 17:46:36,098  INFO StartLogger - Initializing modules order
+14 Jun 2026 17:46:36,110  INFO StartLogger - Initializing metacodes and classes
+14 Jun 2026 17:46:36,585  INFO StartLogger - Error starting server, server will be stopped
+14 Jun 2026 17:46:36,585  INFO StartLogger - Server is stopping...
+14 Jun 2026 17:46:36,585  INFO StartLogger - Logics instance is stopping...
+14 Jun 2026 17:46:36,587  INFO StartLogger - Logics instance has stopped...
+14 Jun 2026 17:46:36,588  INFO StartLogger - Server has stopped...
+14 Jun 2026 17:48:31,780  INFO StartLogger - Server is starting...
+14 Jun 2026 17:48:32,164  INFO StartLogger - Current version: 6.2 (373)
+14 Jun 2026 17:48:32,167  INFO StartLogger - Java version: 21.0.11
+14 Jun 2026 17:48:32,168  INFO StartLogger - Class path: .:./*:../server.jar
+14 Jun 2026 17:48:32,191  INFO StartLogger - JVM arguments: []
+14 Jun 2026 17:48:32,990  INFO StartLogger - Logics instance is starting...
+14 Jun 2026 17:48:33,005  INFO StartLogger - Initializing BusinessLogics
+14 Jun 2026 17:48:33,011  INFO StartLogger - Initializing string literals data
+14 Jun 2026 17:48:33,011  INFO StartLogger - Initializing localizer
+14 Jun 2026 17:48:33,011  INFO StartLogger - Creating modules
+14 Jun 2026 17:48:33,805  INFO StartLogger - Initializing dependencies
+14 Jun 2026 17:48:33,918  INFO StartLogger - Initializing modules order
+14 Jun 2026 17:48:33,920  INFO StartLogger - Initializing metacodes and classes
+14 Jun 2026 17:48:34,212  INFO StartLogger - Error starting server, server will be stopped
+14 Jun 2026 17:48:34,212  INFO StartLogger - Server is stopping...
+14 Jun 2026 17:48:34,213  INFO StartLogger - Logics instance is stopping...
+14 Jun 2026 17:48:34,213  INFO StartLogger - Logics instance has stopped...
+14 Jun 2026 17:48:34,214  INFO StartLogger - Server has stopped...
+14 Jun 2026 17:51:11,280  INFO StartLogger - Server is starting...
+14 Jun 2026 17:51:11,461  INFO StartLogger - Current version: 6.2 (373)
+14 Jun 2026 17:51:11,462  INFO StartLogger - Java version: 21.0.11
+14 Jun 2026 17:51:11,462  INFO StartLogger - Class path: .:./*:../server.jar
+14 Jun 2026 17:51:11,469  INFO StartLogger - JVM arguments: []
+14 Jun 2026 17:51:12,113  INFO StartLogger - Logics instance is starting...
+14 Jun 2026 17:51:12,132  INFO StartLogger - Initializing BusinessLogics
+14 Jun 2026 17:51:12,143  INFO StartLogger - Initializing string literals data
+14 Jun 2026 17:51:12,143  INFO StartLogger - Creating modules
+14 Jun 2026 17:51:12,143  INFO StartLogger - Initializing localizer
+14 Jun 2026 17:51:13,306  INFO StartLogger - Initializing dependencies
+14 Jun 2026 17:51:13,465  INFO StartLogger - Initializing modules order
+14 Jun 2026 17:51:13,469  INFO StartLogger - Initializing metacodes and classes
+14 Jun 2026 17:51:14,058  INFO StartLogger - Error starting server, server will be stopped
+14 Jun 2026 17:51:14,059  INFO StartLogger - Server is stopping...
+14 Jun 2026 17:51:14,060  INFO StartLogger - Logics instance is stopping...
+14 Jun 2026 17:51:14,061  INFO StartLogger - Logics instance has stopped...
+14 Jun 2026 17:51:14,063  INFO StartLogger - Server has stopped...
+14 Jun 2026 17:54:30,697  INFO StartLogger - Server is starting...
+14 Jun 2026 17:54:30,944  INFO StartLogger - Current version: 6.2 (373)
+14 Jun 2026 17:54:30,949  INFO StartLogger - Java version: 21.0.11
+14 Jun 2026 17:54:30,950  INFO StartLogger - Class path: .:./*:../server.jar
+14 Jun 2026 17:54:30,970  INFO StartLogger - JVM arguments: []
+14 Jun 2026 17:54:31,650  INFO StartLogger - Logics instance is starting...
+14 Jun 2026 17:54:31,665  INFO StartLogger - Initializing BusinessLogics
+14 Jun 2026 17:54:31,676  INFO StartLogger - Initializing localizer
+14 Jun 2026 17:54:31,677  INFO StartLogger - Creating modules
+14 Jun 2026 17:54:31,677  INFO StartLogger - Initializing string literals data
+14 Jun 2026 17:54:32,286  INFO StartLogger - Initializing dependencies
+14 Jun 2026 17:54:32,391  INFO StartLogger - Initializing modules order
+14 Jun 2026 17:54:32,392  INFO StartLogger - Initializing metacodes and classes
+14 Jun 2026 17:54:32,665  INFO StartLogger - Initializing object class
+14 Jun 2026 17:54:32,668  INFO StartLogger - Initializing tables
+14 Jun 2026 17:54:32,706  INFO StartLogger - Initializing class tables
+14 Jun 2026 17:54:32,758  INFO StartLogger - Initializing full tables with one key
+14 Jun 2026 17:54:32,759  INFO StartLogger - Initializing main logic
+14 Jun 2026 17:54:32,766  INFO StartLogger - Initializing main logic for module : #1 of 50 System (actual: 1)
+14 Jun 2026 17:54:33,074  INFO StartLogger - Initializing main logic for module : #2 of 50 Sound (actual: 27)
+14 Jun 2026 17:54:33,074  INFO StartLogger - Initializing main logic for module : #3 of 50 Printer (actual: 10)
+14 Jun 2026 17:54:33,074  INFO StartLogger - Initializing main logic for module : #4 of 50 Time (actual: 2)
+14 Jun 2026 17:54:33,075  INFO StartLogger - Initializing main logic for module : #6 of 50 UserEvents (actual: 15)
+14 Jun 2026 17:54:33,075  INFO StartLogger - Initializing main logic for module : #5 of 50 Com (actual: 43)
+14 Jun 2026 17:54:33,076  INFO StartLogger - Initializing main logic for module : #8 of 50 MasterData (actual: 7)
+14 Jun 2026 17:54:33,077  INFO StartLogger - Initializing main logic for module : #9 of 50 DefaultData (actual: 12)
+14 Jun 2026 17:54:33,076  INFO StartLogger - Initializing main logic for module : #7 of 50 DocumentManagement (actual: 45)
+14 Jun 2026 17:54:33,078  INFO StartLogger - Initializing main logic for module : #11 of 50 Integration (actual: 40)
+14 Jun 2026 17:54:33,078  INFO StartLogger - Initializing main logic for module : #12 of 50 ProcessUtils (actual: 29)
+14 Jun 2026 17:54:33,077  INFO StartLogger - Initializing main logic for module : #10 of 50 Image (actual: 11)
+14 Jun 2026 17:54:33,085  INFO StartLogger - Initializing main logic for module : #13 of 50 Numerator (actual: 13)
+14 Jun 2026 17:54:33,360  INFO StartLogger - Initializing main logic for module : #14 of 50 Utils (actual: 3)
+14 Jun 2026 17:54:33,419  INFO StartLogger - Initializing main logic for module : #15 of 50 Authentication (actual: 4)
+14 Jun 2026 17:54:33,420  INFO StartLogger - Initializing main logic for module : #16 of 50 I18n (actual: 26)
+14 Jun 2026 17:54:33,420  INFO StartLogger - Initializing main logic for module : #18 of 50 Excel (actual: 18)
+14 Jun 2026 17:54:33,420  INFO StartLogger - Initializing main logic for module : #17 of 50 Schedule (actual: 50)
+14 Jun 2026 17:54:33,420  INFO StartLogger - Initializing main logic for module : #19 of 50 Hierarchy (actual: 17)
+14 Jun 2026 17:54:33,526  INFO StartLogger - Initializing main logic for module : #20 of 50 Reflection (actual: 5)
+14 Jun 2026 17:54:33,526  INFO StartLogger - Initializing main logic for module : #23 of 50 Document (actual: 14)
+14 Jun 2026 17:54:33,526  INFO StartLogger - Initializing main logic for module : #22 of 50 Historizable (actual: 16)
+14 Jun 2026 17:54:33,526  INFO StartLogger - Initializing main logic for module : #21 of 50 ProcessMonitor (actual: 38)
+14 Jun 2026 17:54:33,596  INFO StartLogger - Initializing main logic for module : #24 of 50 Messenger (actual: 24)
+14 Jun 2026 17:54:33,596  INFO StartLogger - Initializing main logic for module : #25 of 50 SystemEvents (actual: 6)
+14 Jun 2026 17:54:33,602  INFO StartLogger - Initializing main logic for module : #26 of 50 Whatsapp (actual: 25)
+14 Jun 2026 17:54:33,603  INFO StartLogger - Initializing main logic for module : #28 of 50 Viber (actual: 31)
+14 Jun 2026 17:54:33,604  INFO StartLogger - Initializing main logic for module : #30 of 50 Slack (actual: 33)
+14 Jun 2026 17:54:33,602  INFO StartLogger - Initializing main logic for module : #27 of 50 Skype (actual: 48)
+14 Jun 2026 17:54:33,603  INFO StartLogger - Initializing main logic for module : #29 of 50 Telegram (actual: 44)
+14 Jun 2026 17:54:33,693  INFO StartLogger - Initializing main logic for module : #31 of 50 JKanban (actual: 32)
+14 Jun 2026 17:54:33,693  INFO StartLogger - Initializing main logic for module : #35 of 50 Icon (actual: 34)
+14 Jun 2026 17:54:33,693  INFO StartLogger - Initializing main logic for module : #32 of 50 FrappeGantt (actual: 35)
+14 Jun 2026 17:54:33,693  INFO StartLogger - Initializing main logic for module : #33 of 50 Email (actual: 19)
+14 Jun 2026 17:54:33,693  INFO StartLogger - Initializing main logic for module : #34 of 50 WebSocket (actual: 46)
+14 Jun 2026 17:54:33,695  INFO StartLogger - Initializing main logic for module : #40 of 50 OpenCV (actual: 49)
+14 Jun 2026 17:54:33,695  INFO StartLogger - Initializing main logic for module : #37 of 50 RabbitMQ (actual: 47)
+14 Jun 2026 17:54:33,694  INFO StartLogger - Initializing main logic for module : #36 of 50 Geo (actual: 30)
+14 Jun 2026 17:54:33,695  INFO StartLogger - Initializing main logic for module : #38 of 50 Chart (actual: 42)
+14 Jun 2026 17:54:33,695  INFO StartLogger - Initializing main logic for module : #39 of 50 Word (actual: 8)
+14 Jun 2026 17:54:33,699  INFO StartLogger - Initializing main logic for module : #41 of 50 QZTray (actual: 28)
+14 Jun 2026 17:54:33,704  INFO StartLogger - Initializing main logic for module : #42 of 50 Carousel (actual: 9)
+14 Jun 2026 17:54:33,745  INFO StartLogger - Initializing main logic for module : #43 of 50 Security (actual: 20)
+14 Jun 2026 17:54:33,804  INFO StartLogger - Initializing main logic for module : #44 of 50 Service (actual: 21)
+14 Jun 2026 17:54:33,866  INFO StartLogger - Initializing main logic for module : #45 of 50 Chat (actual: 41)
+14 Jun 2026 17:54:33,866  INFO StartLogger - Initializing main logic for module : #46 of 50 Scheduler (actual: 36)
+14 Jun 2026 17:54:33,866  INFO StartLogger - Initializing main logic for module : #47 of 50 SQLUtils (actual: 39)
+14 Jun 2026 17:54:33,867  INFO StartLogger - Initializing main logic for module : #49 of 50 Profiler (actual: 22)
+14 Jun 2026 17:54:33,867  INFO StartLogger - Initializing main logic for module : #48 of 50 Eval (actual: 23)
+14 Jun 2026 17:54:33,980  INFO StartLogger - Initializing main logic for module : #50 of 50 Backup (actual: 37)
+14 Jun 2026 17:54:34,046  INFO StartLogger - Error starting server, server will be stopped
+14 Jun 2026 17:54:34,047  INFO StartLogger - Server is stopping...
+14 Jun 2026 17:54:34,047  INFO StartLogger - Logics instance is stopping...
+14 Jun 2026 17:54:34,049  INFO StartLogger - Logics instance has stopped...
+14 Jun 2026 17:54:34,050  INFO StartLogger - Server has stopped...
+14 Jun 2026 17:56:19,902  INFO StartLogger - Server is starting...
+14 Jun 2026 17:56:20,061  INFO StartLogger - Current version: 6.2 (373)
+14 Jun 2026 17:56:20,063  INFO StartLogger - Java version: 21.0.11
+14 Jun 2026 17:56:20,064  INFO StartLogger - Class path: .:./*:../server.jar
+14 Jun 2026 17:56:20,077  INFO StartLogger - JVM arguments: []
+14 Jun 2026 17:56:20,859  INFO StartLogger - Logics instance is starting...
+14 Jun 2026 17:56:20,878  INFO StartLogger - Initializing BusinessLogics
+14 Jun 2026 17:56:20,899  INFO StartLogger - Initializing string literals data
+14 Jun 2026 17:56:20,899  INFO StartLogger - Creating modules
+14 Jun 2026 17:56:20,899  INFO StartLogger - Initializing localizer
+14 Jun 2026 17:56:21,455  INFO StartLogger - Initializing dependencies
+14 Jun 2026 17:56:21,770  INFO StartLogger - Initializing modules order
+14 Jun 2026 17:56:21,795  INFO StartLogger - Initializing metacodes and classes
+14 Jun 2026 17:56:22,460  INFO StartLogger - Error starting server, server will be stopped
+14 Jun 2026 17:56:22,461  INFO StartLogger - Server is stopping...
+14 Jun 2026 17:56:22,461  INFO StartLogger - Logics instance is stopping...
+14 Jun 2026 17:56:22,463  INFO StartLogger - Logics instance has stopped...
+14 Jun 2026 17:56:22,466  INFO StartLogger - Server has stopped...
+14 Jun 2026 17:57:21,177  INFO StartLogger - Server is starting...
+14 Jun 2026 17:57:21,372  INFO StartLogger - Current version: 6.2 (373)
+14 Jun 2026 17:57:21,374  INFO StartLogger - Java version: 21.0.11
+14 Jun 2026 17:57:21,374  INFO StartLogger - Class path: .:./*:../server.jar
+14 Jun 2026 17:57:21,384  INFO StartLogger - JVM arguments: []
+14 Jun 2026 17:57:22,522  INFO StartLogger - Logics instance is starting...
+14 Jun 2026 17:57:22,537  INFO StartLogger - Initializing BusinessLogics
+14 Jun 2026 17:57:22,548  INFO StartLogger - Initializing string literals data
+14 Jun 2026 17:57:22,548  INFO StartLogger - Creating modules
+14 Jun 2026 17:57:22,548  INFO StartLogger - Initializing localizer
+14 Jun 2026 17:57:23,050  INFO StartLogger - Initializing dependencies
+14 Jun 2026 17:57:23,159  INFO StartLogger - Initializing modules order
+14 Jun 2026 17:57:23,160  INFO StartLogger - Initializing metacodes and classes
+14 Jun 2026 17:57:23,430  INFO StartLogger - Initializing object class
+14 Jun 2026 17:57:23,434  INFO StartLogger - Initializing tables
+14 Jun 2026 17:57:23,473  INFO StartLogger - Initializing class tables
+14 Jun 2026 17:57:23,524  INFO StartLogger - Initializing full tables with one key
+14 Jun 2026 17:57:23,526  INFO StartLogger - Initializing main logic
+14 Jun 2026 17:57:23,532  INFO StartLogger - Initializing main logic for module : #1 of 50 System (actual: 1)
+14 Jun 2026 17:57:23,803  INFO StartLogger - Initializing main logic for module : #2 of 50 Sound (actual: 27)
+14 Jun 2026 17:57:23,803  INFO StartLogger - Initializing main logic for module : #3 of 50 Com (actual: 43)
+14 Jun 2026 17:57:23,804  INFO StartLogger - Initializing main logic for module : #5 of 50 DefaultData (actual: 12)
+14 Jun 2026 17:57:23,804  INFO StartLogger - Initializing main logic for module : #6 of 50 UserEvents (actual: 15)
+14 Jun 2026 17:57:23,803  INFO StartLogger - Initializing main logic for module : #4 of 50 Integration (actual: 40)
+14 Jun 2026 17:57:23,805  INFO StartLogger - Initializing main logic for module : #7 of 50 DocumentManagement (actual: 45)
+14 Jun 2026 17:57:23,811  INFO StartLogger - Initializing main logic for module : #8 of 50 Image (actual: 11)
+14 Jun 2026 17:57:23,813  INFO StartLogger - Initializing main logic for module : #9 of 50 MasterData (actual: 7)
+14 Jun 2026 17:57:23,813  INFO StartLogger - Initializing main logic for module : #10 of 50 Printer (actual: 10)
+14 Jun 2026 17:57:23,814  INFO StartLogger - Initializing main logic for module : #12 of 50 ProcessUtils (actual: 29)
+14 Jun 2026 17:57:23,813  INFO StartLogger - Initializing main logic for module : #11 of 50 Time (actual: 2)
+14 Jun 2026 17:57:23,815  INFO StartLogger - Initializing main logic for module : #13 of 50 Numerator (actual: 13)
+14 Jun 2026 17:57:24,082  INFO StartLogger - Initializing main logic for module : #14 of 50 Utils (actual: 3)
+14 Jun 2026 17:57:24,142  INFO StartLogger - Initializing main logic for module : #15 of 50 Hierarchy (actual: 17)
+14 Jun 2026 17:57:24,142  INFO StartLogger - Initializing main logic for module : #17 of 50 Excel (actual: 18)
+14 Jun 2026 17:57:24,142  INFO StartLogger - Initializing main logic for module : #16 of 50 Schedule (actual: 50)
+14 Jun 2026 17:57:24,143  INFO StartLogger - Initializing main logic for module : #19 of 50 I18n (actual: 26)
+14 Jun 2026 17:57:24,143  INFO StartLogger - Initializing main logic for module : #18 of 50 Authentication (actual: 4)
+14 Jun 2026 17:57:24,248  INFO StartLogger - Initializing main logic for module : #20 of 50 Historizable (actual: 16)
+14 Jun 2026 17:57:24,249  INFO StartLogger - Initializing main logic for module : #23 of 50 ProcessMonitor (actual: 38)
+14 Jun 2026 17:57:24,248  INFO StartLogger - Initializing main logic for module : #22 of 50 Document (actual: 14)
+14 Jun 2026 17:57:24,248  INFO StartLogger - Initializing main logic for module : #21 of 50 Reflection (actual: 5)
+14 Jun 2026 17:57:24,346  INFO StartLogger - Initializing main logic for module : #24 of 50 Messenger (actual: 24)
+14 Jun 2026 17:57:24,346  INFO StartLogger - Initializing main logic for module : #25 of 50 SystemEvents (actual: 6)
+14 Jun 2026 17:57:24,352  INFO StartLogger - Initializing main logic for module : #26 of 50 Slack (actual: 33)
+14 Jun 2026 17:57:24,352  INFO StartLogger - Initializing main logic for module : #27 of 50 Skype (actual: 48)
+14 Jun 2026 17:57:24,353  INFO StartLogger - Initializing main logic for module : #29 of 50 Telegram (actual: 44)
+14 Jun 2026 17:57:24,352  INFO StartLogger - Initializing main logic for module : #28 of 50 Viber (actual: 31)
+14 Jun 2026 17:57:24,353  INFO StartLogger - Initializing main logic for module : #30 of 50 Whatsapp (actual: 25)
+14 Jun 2026 17:57:24,438  INFO StartLogger - Initializing main logic for module : #31 of 50 Word (actual: 8)
+14 Jun 2026 17:57:24,438  INFO StartLogger - Initializing main logic for module : #32 of 50 RabbitMQ (actual: 47)
+14 Jun 2026 17:57:24,439  INFO StartLogger - Initializing main logic for module : #36 of 50 WebSocket (actual: 46)
+14 Jun 2026 17:57:24,439  INFO StartLogger - Initializing main logic for module : #34 of 50 Geo (actual: 30)
+14 Jun 2026 17:57:24,439  INFO StartLogger - Initializing main logic for module : #33 of 50 FrappeGantt (actual: 35)
+14 Jun 2026 17:57:24,439  INFO StartLogger - Initializing main logic for module : #37 of 50 OpenCV (actual: 49)
+14 Jun 2026 17:57:24,439  INFO StartLogger - Initializing main logic for module : #35 of 50 Email (actual: 19)
+14 Jun 2026 17:57:24,439  INFO StartLogger - Initializing main logic for module : #38 of 50 Icon (actual: 34)
+14 Jun 2026 17:57:24,441  INFO StartLogger - Initializing main logic for module : #39 of 50 QZTray (actual: 28)
+14 Jun 2026 17:57:24,446  INFO StartLogger - Initializing main logic for module : #40 of 50 Carousel (actual: 9)
+14 Jun 2026 17:57:24,447  INFO StartLogger - Initializing main logic for module : #41 of 50 JKanban (actual: 32)
+14 Jun 2026 17:57:24,448  INFO StartLogger - Initializing main logic for module : #42 of 50 Chart (actual: 42)
+14 Jun 2026 17:57:24,491  INFO StartLogger - Initializing main logic for module : #43 of 50 Security (actual: 20)
+14 Jun 2026 17:57:24,549  INFO StartLogger - Initializing main logic for module : #44 of 50 Service (actual: 21)
+14 Jun 2026 17:57:24,613  INFO StartLogger - Initializing main logic for module : #45 of 50 Profiler (actual: 22)
+14 Jun 2026 17:57:24,613  INFO StartLogger - Initializing main logic for module : #46 of 50 SQLUtils (actual: 39)
+14 Jun 2026 17:57:24,614  INFO StartLogger - Initializing main logic for module : #48 of 50 Eval (actual: 23)
+14 Jun 2026 17:57:24,613  INFO StartLogger - Initializing main logic for module : #47 of 50 Chat (actual: 41)
+14 Jun 2026 17:57:24,614  INFO StartLogger - Initializing main logic for module : #49 of 50 Scheduler (actual: 36)
+14 Jun 2026 17:57:24,673  INFO StartLogger - Initializing main logic for module : #50 of 50 Backup (actual: 37)
+14 Jun 2026 17:57:24,698  INFO StartLogger - Error starting server, server will be stopped
+14 Jun 2026 17:57:24,698  INFO StartLogger - Server is stopping...
+14 Jun 2026 17:57:24,698  INFO StartLogger - Logics instance is stopping...
+14 Jun 2026 17:57:24,699  INFO StartLogger - Logics instance has stopped...
+14 Jun 2026 17:57:24,700  INFO StartLogger - Server has stopped...
+14 Jun 2026 17:58:54,404  INFO StartLogger - Server is starting...
+14 Jun 2026 17:58:54,492  INFO StartLogger - Current version: 6.2 (373)
+14 Jun 2026 17:58:54,495  INFO StartLogger - Java version: 21.0.11
+14 Jun 2026 17:58:54,495  INFO StartLogger - Class path: .:./*:../server.jar
+14 Jun 2026 17:58:54,508  INFO StartLogger - JVM arguments: []
+14 Jun 2026 17:58:55,053  INFO StartLogger - Logics instance is starting...
+14 Jun 2026 17:58:55,065  INFO StartLogger - Initializing BusinessLogics
+14 Jun 2026 17:58:55,070  INFO StartLogger - Initializing string literals data
+14 Jun 2026 17:58:55,070  INFO StartLogger - Creating modules
+14 Jun 2026 17:58:55,070  INFO StartLogger - Initializing localizer
+14 Jun 2026 17:58:55,421  INFO StartLogger - Initializing dependencies
+14 Jun 2026 17:58:55,540  INFO StartLogger - Initializing modules order
+14 Jun 2026 17:58:55,544  INFO StartLogger - Initializing metacodes and classes
+14 Jun 2026 17:58:55,903  INFO StartLogger - Initializing object class
+14 Jun 2026 17:58:55,905  INFO StartLogger - Initializing tables
+14 Jun 2026 17:58:55,957  INFO StartLogger - Initializing class tables
+14 Jun 2026 17:58:56,006  INFO StartLogger - Initializing full tables with one key
+14 Jun 2026 17:58:56,008  INFO StartLogger - Initializing main logic
+14 Jun 2026 17:58:56,019  INFO StartLogger - Initializing main logic for module : #1 of 50 System (actual: 1)
+14 Jun 2026 17:58:56,553  INFO StartLogger - Initializing main logic for module : #2 of 50 Printer (actual: 10)
+14 Jun 2026 17:58:56,553  INFO StartLogger - Initializing main logic for module : #3 of 50 Sound (actual: 27)
+14 Jun 2026 17:58:56,554  INFO StartLogger - Initializing main logic for module : #6 of 50 Com (actual: 43)
+14 Jun 2026 17:58:56,554  INFO StartLogger - Initializing main logic for module : #4 of 50 Image (actual: 11)
+14 Jun 2026 17:58:56,555  INFO StartLogger - Initializing main logic for module : #9 of 50 Time (actual: 2)
+14 Jun 2026 17:58:56,555  INFO StartLogger - Initializing main logic for module : #8 of 50 DocumentManagement (actual: 45)
+14 Jun 2026 17:58:56,555  INFO StartLogger - Initializing main logic for module : #7 of 50 MasterData (actual: 7)
+14 Jun 2026 17:58:56,554  INFO StartLogger - Initializing main logic for module : #5 of 50 Integration (actual: 40)
+14 Jun 2026 17:58:56,556  INFO StartLogger - Initializing main logic for module : #11 of 50 DefaultData (actual: 12)
+14 Jun 2026 17:58:56,555  INFO StartLogger - Initializing main logic for module : #10 of 50 UserEvents (actual: 15)
+14 Jun 2026 17:58:56,563  INFO StartLogger - Initializing main logic for module : #13 of 50 Numerator (actual: 13)
+14 Jun 2026 17:58:56,560  INFO StartLogger - Initializing main logic for module : #12 of 50 ProcessUtils (actual: 29)
+14 Jun 2026 17:58:56,829  INFO StartLogger - Initializing main logic for module : #14 of 50 Utils (actual: 3)
+14 Jun 2026 17:58:56,911  INFO StartLogger - Initializing main logic for module : #15 of 50 Excel (actual: 18)
+14 Jun 2026 17:58:56,911  INFO StartLogger - Initializing main logic for module : #17 of 50 Hierarchy (actual: 17)
+14 Jun 2026 17:58:56,911  INFO StartLogger - Initializing main logic for module : #16 of 50 Authentication (actual: 4)
+14 Jun 2026 17:58:56,912  INFO StartLogger - Initializing main logic for module : #19 of 50 Schedule (actual: 50)
+14 Jun 2026 17:58:56,911  INFO StartLogger - Initializing main logic for module : #18 of 50 I18n (actual: 26)
+14 Jun 2026 17:58:57,008  INFO StartLogger - Initializing main logic for module : #20 of 50 Reflection (actual: 5)
+14 Jun 2026 17:58:57,008  INFO StartLogger - Initializing main logic for module : #23 of 50 Historizable (actual: 16)
+14 Jun 2026 17:58:57,008  INFO StartLogger - Initializing main logic for module : #22 of 50 ProcessMonitor (actual: 38)
+14 Jun 2026 17:58:57,008  INFO StartLogger - Initializing main logic for module : #21 of 50 Document (actual: 14)
+14 Jun 2026 17:58:57,090  INFO StartLogger - Initializing main logic for module : #24 of 50 Messenger (actual: 24)
+14 Jun 2026 17:58:57,091  INFO StartLogger - Initializing main logic for module : #25 of 50 SystemEvents (actual: 6)
+14 Jun 2026 17:58:57,104  INFO StartLogger - Initializing main logic for module : #26 of 50 Slack (actual: 33)
+14 Jun 2026 17:58:57,104  INFO StartLogger - Initializing main logic for module : #27 of 50 Whatsapp (actual: 25)
+14 Jun 2026 17:58:57,105  INFO StartLogger - Initializing main logic for module : #28 of 50 Telegram (actual: 44)
+14 Jun 2026 17:58:57,106  INFO StartLogger - Initializing main logic for module : #30 of 50 Viber (actual: 31)
+14 Jun 2026 17:58:57,106  INFO StartLogger - Initializing main logic for module : #29 of 50 Skype (actual: 48)
+14 Jun 2026 17:58:57,326  INFO StartLogger - Initializing main logic for module : #31 of 50 JKanban (actual: 32)
+14 Jun 2026 17:58:57,327  INFO StartLogger - Initializing main logic for module : #35 of 50 RabbitMQ (actual: 47)
+14 Jun 2026 17:58:57,327  INFO StartLogger - Initializing main logic for module : #34 of 50 Geo (actual: 30)
+14 Jun 2026 17:58:57,326  INFO StartLogger - Initializing main logic for module : #32 of 50 WebSocket (actual: 46)
+14 Jun 2026 17:58:57,327  INFO StartLogger - Initializing main logic for module : #33 of 50 Email (actual: 19)
+14 Jun 2026 17:58:57,327  INFO StartLogger - Initializing main logic for module : #37 of 50 Word (actual: 8)
+14 Jun 2026 17:58:57,327  INFO StartLogger - Initializing main logic for module : #38 of 50 Icon (actual: 34)
+14 Jun 2026 17:58:57,328  INFO StartLogger - Initializing main logic for module : #39 of 50 OpenCV (actual: 49)
+14 Jun 2026 17:58:57,327  INFO StartLogger - Initializing main logic for module : #36 of 50 FrappeGantt (actual: 35)
+14 Jun 2026 17:58:57,335  INFO StartLogger - Initializing main logic for module : #40 of 50 QZTray (actual: 28)
+14 Jun 2026 17:58:57,372  INFO StartLogger - Initializing main logic for module : #41 of 50 Carousel (actual: 9)
+14 Jun 2026 17:58:57,374  INFO StartLogger - Initializing main logic for module : #42 of 50 Chart (actual: 42)
+14 Jun 2026 17:58:57,468  INFO StartLogger - Initializing main logic for module : #43 of 50 Security (actual: 20)
+14 Jun 2026 17:58:57,523  INFO StartLogger - Initializing main logic for module : #44 of 50 Service (actual: 21)
+14 Jun 2026 17:58:57,580  INFO StartLogger - Initializing main logic for module : #45 of 50 Profiler (actual: 22)
+14 Jun 2026 17:58:57,581  INFO StartLogger - Initializing main logic for module : #47 of 50 Scheduler (actual: 36)
+14 Jun 2026 17:58:57,581  INFO StartLogger - Initializing main logic for module : #46 of 50 Chat (actual: 41)
+14 Jun 2026 17:58:57,581  INFO StartLogger - Initializing main logic for module : #49 of 50 Eval (actual: 23)
+14 Jun 2026 17:58:57,581  INFO StartLogger - Initializing main logic for module : #48 of 50 SQLUtils (actual: 39)
+14 Jun 2026 17:58:57,617  INFO StartLogger - Initializing main logic for module : #50 of 50 Backup (actual: 37)
+14 Jun 2026 17:58:57,632  INFO StartLogger - Error starting server, server will be stopped
+14 Jun 2026 17:58:57,633  INFO StartLogger - Server is stopping...
+14 Jun 2026 17:58:57,633  INFO StartLogger - Logics instance is stopping...
+14 Jun 2026 17:58:57,633  INFO StartLogger - Logics instance has stopped...
+14 Jun 2026 17:58:57,634  INFO StartLogger - Server has stopped...
+14 Jun 2026 17:59:24,674  INFO StartLogger - Server is starting...
+14 Jun 2026 17:59:24,835  INFO StartLogger - Current version: 6.2 (373)
+14 Jun 2026 17:59:24,837  INFO StartLogger - Java version: 21.0.11
+14 Jun 2026 17:59:24,837  INFO StartLogger - Class path: .:./*:../server.jar
+14 Jun 2026 17:59:24,845  INFO StartLogger - JVM arguments: []
+14 Jun 2026 17:59:25,486  INFO StartLogger - Logics instance is starting...
+14 Jun 2026 17:59:25,498  INFO StartLogger - Initializing BusinessLogics
+14 Jun 2026 17:59:25,504  INFO StartLogger - Initializing string literals data
+14 Jun 2026 17:59:25,504  INFO StartLogger - Initializing localizer
+14 Jun 2026 17:59:25,504  INFO StartLogger - Creating modules
+14 Jun 2026 17:59:25,979  INFO StartLogger - Initializing dependencies
+14 Jun 2026 17:59:26,090  INFO StartLogger - Initializing modules order
+14 Jun 2026 17:59:26,092  INFO StartLogger - Initializing metacodes and classes
+14 Jun 2026 17:59:26,370  INFO StartLogger - Initializing object class
+14 Jun 2026 17:59:26,373  INFO StartLogger - Initializing tables
+14 Jun 2026 17:59:26,407  INFO StartLogger - Initializing class tables
+14 Jun 2026 17:59:26,457  INFO StartLogger - Initializing full tables with one key
+14 Jun 2026 17:59:26,459  INFO StartLogger - Initializing main logic
+14 Jun 2026 17:59:26,466  INFO StartLogger - Initializing main logic for module : #1 of 50 System (actual: 1)
+14 Jun 2026 17:59:26,776  INFO StartLogger - Initializing main logic for module : #2 of 50 UserEvents (actual: 15)
+14 Jun 2026 17:59:26,776  INFO StartLogger - Initializing main logic for module : #4 of 50 Image (actual: 11)
+14 Jun 2026 17:59:26,776  INFO StartLogger - Initializing main logic for module : #3 of 50 Time (actual: 2)
+14 Jun 2026 17:59:26,776  INFO StartLogger - Initializing main logic for module : #5 of 50 MasterData (actual: 7)
+14 Jun 2026 17:59:26,776  INFO StartLogger - Initializing main logic for module : #6 of 50 ProcessUtils (actual: 29)
+14 Jun 2026 17:59:26,779  INFO StartLogger - Initializing main logic for module : #7 of 50 DefaultData (actual: 12)
+14 Jun 2026 17:59:26,781  INFO StartLogger - Initializing main logic for module : #8 of 50 Printer (actual: 10)
+14 Jun 2026 17:59:26,783  INFO StartLogger - Initializing main logic for module : #10 of 50 Integration (actual: 40)
+14 Jun 2026 17:59:26,783  INFO StartLogger - Initializing main logic for module : #11 of 50 Com (actual: 43)
+14 Jun 2026 17:59:26,783  INFO StartLogger - Initializing main logic for module : #9 of 50 DocumentManagement (actual: 45)
+14 Jun 2026 17:59:26,784  INFO StartLogger - Initializing main logic for module : #12 of 50 Numerator (actual: 13)
+14 Jun 2026 17:59:26,787  INFO StartLogger - Initializing main logic for module : #13 of 50 Sound (actual: 27)
+14 Jun 2026 17:59:27,068  INFO StartLogger - Initializing main logic for module : #14 of 50 Utils (actual: 3)
+14 Jun 2026 17:59:27,127  INFO StartLogger - Initializing main logic for module : #15 of 50 Excel (actual: 18)
+14 Jun 2026 17:59:27,127  INFO StartLogger - Initializing main logic for module : #16 of 50 Authentication (actual: 4)
+14 Jun 2026 17:59:27,127  INFO StartLogger - Initializing main logic for module : #17 of 50 Hierarchy (actual: 17)
+14 Jun 2026 17:59:27,128  INFO StartLogger - Initializing main logic for module : #19 of 50 I18n (actual: 26)
+14 Jun 2026 17:59:27,127  INFO StartLogger - Initializing main logic for module : #18 of 50 Schedule (actual: 50)
+14 Jun 2026 17:59:27,255  INFO StartLogger - Initializing main logic for module : #20 of 50 Historizable (actual: 16)
+14 Jun 2026 17:59:27,255  INFO StartLogger - Initializing main logic for module : #23 of 50 Document (actual: 14)
+14 Jun 2026 17:59:27,255  INFO StartLogger - Initializing main logic for module : #22 of 50 Reflection (actual: 5)
+14 Jun 2026 17:59:27,255  INFO StartLogger - Initializing main logic for module : #21 of 50 ProcessMonitor (actual: 38)
+14 Jun 2026 17:59:27,322  INFO StartLogger - Initializing main logic for module : #24 of 50 Messenger (actual: 24)
+14 Jun 2026 17:59:27,322  INFO StartLogger - Initializing main logic for module : #25 of 50 SystemEvents (actual: 6)
+14 Jun 2026 17:59:27,330  INFO StartLogger - Initializing main logic for module : #26 of 50 Whatsapp (actual: 25)
+14 Jun 2026 17:59:27,331  INFO StartLogger - Initializing main logic for module : #29 of 50 Slack (actual: 33)
+14 Jun 2026 17:59:27,331  INFO StartLogger - Initializing main logic for module : #28 of 50 Skype (actual: 48)
+14 Jun 2026 17:59:27,331  INFO StartLogger - Initializing main logic for module : #30 of 50 Viber (actual: 31)
+14 Jun 2026 17:59:27,331  INFO StartLogger - Initializing main logic for module : #27 of 50 Telegram (actual: 44)
+14 Jun 2026 17:59:27,412  INFO StartLogger - Initializing main logic for module : #31 of 50 Icon (actual: 34)
+14 Jun 2026 17:59:27,413  INFO StartLogger - Initializing main logic for module : #32 of 50 Word (actual: 8)
+14 Jun 2026 17:59:27,413  INFO StartLogger - Initializing main logic for module : #37 of 50 Email (actual: 19)
+14 Jun 2026 17:59:27,414  INFO StartLogger - Initializing main logic for module : #38 of 50 Geo (actual: 30)
+14 Jun 2026 17:59:27,413  INFO StartLogger - Initializing main logic for module : #36 of 50 Carousel (actual: 9)
+14 Jun 2026 17:59:27,413  INFO StartLogger - Initializing main logic for module : #35 of 50 FrappeGantt (actual: 35)
+14 Jun 2026 17:59:27,419  INFO StartLogger - Initializing main logic for module : #40 of 50 QZTray (actual: 28)
+14 Jun 2026 17:59:27,413  INFO StartLogger - Initializing main logic for module : #34 of 50 WebSocket (actual: 46)
+14 Jun 2026 17:59:27,413  INFO StartLogger - Initializing main logic for module : #33 of 50 OpenCV (actual: 49)
+14 Jun 2026 17:59:27,417  INFO StartLogger - Initializing main logic for module : #39 of 50 RabbitMQ (actual: 47)
+14 Jun 2026 17:59:27,424  INFO StartLogger - Initializing main logic for module : #41 of 50 JKanban (actual: 32)
+14 Jun 2026 17:59:27,426  INFO StartLogger - Initializing main logic for module : #42 of 50 Chart (actual: 42)
+14 Jun 2026 17:59:27,468  INFO StartLogger - Initializing main logic for module : #43 of 50 Security (actual: 20)
+14 Jun 2026 17:59:27,511  INFO StartLogger - Initializing main logic for module : #44 of 50 Service (actual: 21)
+14 Jun 2026 17:59:27,573  INFO StartLogger - Initializing main logic for module : #45 of 50 Eval (actual: 23)
+14 Jun 2026 17:59:27,573  INFO StartLogger - Initializing main logic for module : #46 of 50 Profiler (actual: 22)
+14 Jun 2026 17:59:27,574  INFO StartLogger - Initializing main logic for module : #49 of 50 Chat (actual: 41)
+14 Jun 2026 17:59:27,573  INFO StartLogger - Initializing main logic for module : #47 of 50 SQLUtils (actual: 39)
+14 Jun 2026 17:59:27,574  INFO StartLogger - Initializing main logic for module : #48 of 50 Scheduler (actual: 36)
+14 Jun 2026 17:59:27,629  INFO StartLogger - Initializing main logic for module : #50 of 50 Backup (actual: 37)
+14 Jun 2026 17:59:27,643  INFO StartLogger - Error starting server, server will be stopped
+14 Jun 2026 17:59:27,643  INFO StartLogger - Server is stopping...
+14 Jun 2026 17:59:27,644  INFO StartLogger - Logics instance is stopping...
+14 Jun 2026 17:59:27,644  INFO StartLogger - Logics instance has stopped...
+14 Jun 2026 17:59:27,646  INFO StartLogger - Server has stopped...
+14 Jun 2026 19:26:18,111  INFO StartLogger - Server is starting...
+14 Jun 2026 19:26:18,268  INFO StartLogger - Current version: 6.2 (373)
+14 Jun 2026 19:26:18,269  INFO StartLogger - Java version: 21.0.11
+14 Jun 2026 19:26:18,269  INFO StartLogger - Class path: .:./*:../server.jar
+14 Jun 2026 19:26:18,290  INFO StartLogger - JVM arguments: []
+14 Jun 2026 19:26:19,173  INFO StartLogger - Logics instance is starting...
+14 Jun 2026 19:26:19,191  INFO StartLogger - Initializing BusinessLogics
+14 Jun 2026 19:26:19,202  INFO StartLogger - Initializing string literals data
+14 Jun 2026 19:26:19,202  INFO StartLogger - Initializing localizer
+14 Jun 2026 19:26:19,204  INFO StartLogger - Creating modules
+14 Jun 2026 19:26:19,866  INFO StartLogger - Initializing dependencies
+14 Jun 2026 19:26:19,987  INFO StartLogger - Initializing modules order
+14 Jun 2026 19:26:19,991  INFO StartLogger - Initializing metacodes and classes
+14 Jun 2026 19:26:20,366  INFO StartLogger - Initializing object class
+14 Jun 2026 19:26:20,369  INFO StartLogger - Initializing tables
+14 Jun 2026 19:26:20,408  INFO StartLogger - Initializing class tables
+14 Jun 2026 19:26:20,465  INFO StartLogger - Initializing full tables with one key
+14 Jun 2026 19:26:20,467  INFO StartLogger - Initializing main logic
+14 Jun 2026 19:26:20,474  INFO StartLogger - Initializing main logic for module : #1 of 50 System (actual: 1)
+14 Jun 2026 19:26:20,903  INFO StartLogger - Initializing main logic for module : #2 of 50 Time (actual: 2)
+14 Jun 2026 19:26:20,907  INFO StartLogger - Initializing main logic for module : #6 of 50 MasterData (actual: 7)
+14 Jun 2026 19:26:20,906  INFO StartLogger - Initializing main logic for module : #5 of 50 Printer (actual: 10)
+14 Jun 2026 19:26:20,911  INFO StartLogger - Initializing main logic for module : #9 of 50 Integration (actual: 40)
+14 Jun 2026 19:26:20,904  INFO StartLogger - Initializing main logic for module : #4 of 50 Image (actual: 11)
+14 Jun 2026 19:26:20,904  INFO StartLogger - Initializing main logic for module : #3 of 50 DefaultData (actual: 12)
+14 Jun 2026 19:26:20,912  INFO StartLogger - Initializing main logic for module : #10 of 50 Com (actual: 43)
+14 Jun 2026 19:26:20,911  INFO StartLogger - Initializing main logic for module : #8 of 50 DocumentManagement (actual: 45)
+14 Jun 2026 19:26:20,910  INFO StartLogger - Initializing main logic for module : #7 of 50 UserEvents (actual: 15)
+14 Jun 2026 19:26:20,922  INFO StartLogger - Initializing main logic for module : #12 of 50 Numerator (actual: 13)
+14 Jun 2026 19:26:20,913  INFO StartLogger - Initializing main logic for module : #11 of 50 Sound (actual: 27)
+14 Jun 2026 19:26:20,925  INFO StartLogger - Initializing main logic for module : #13 of 50 ProcessUtils (actual: 29)
+14 Jun 2026 19:26:21,299  INFO StartLogger - Initializing main logic for module : #14 of 50 Utils (actual: 3)
+14 Jun 2026 19:26:21,379  INFO StartLogger - Initializing main logic for module : #15 of 50 I18n (actual: 26)
+14 Jun 2026 19:26:21,380  INFO StartLogger - Initializing main logic for module : #17 of 50 Excel (actual: 18)
+14 Jun 2026 19:26:21,379  INFO StartLogger - Initializing main logic for module : #16 of 50 Hierarchy (actual: 17)
+14 Jun 2026 19:26:21,380  INFO StartLogger - Initializing main logic for module : #18 of 50 Schedule (actual: 50)
+14 Jun 2026 19:26:21,380  INFO StartLogger - Initializing main logic for module : #19 of 50 Authentication (actual: 4)
+14 Jun 2026 19:26:21,496  INFO StartLogger - Initializing main logic for module : #20 of 50 Document (actual: 14)
+14 Jun 2026 19:26:21,496  INFO StartLogger - Initializing main logic for module : #22 of 50 Historizable (actual: 16)
+14 Jun 2026 19:26:21,496  INFO StartLogger - Initializing main logic for module : #23 of 50 ProcessMonitor (actual: 38)
+14 Jun 2026 19:26:21,496  INFO StartLogger - Initializing main logic for module : #21 of 50 Reflection (actual: 5)
+14 Jun 2026 19:26:21,564  INFO StartLogger - Initializing main logic for module : #24 of 50 Messenger (actual: 24)
+14 Jun 2026 19:26:21,564  INFO StartLogger - Initializing main logic for module : #25 of 50 SystemEvents (actual: 6)
+14 Jun 2026 19:26:21,572  INFO StartLogger - Initializing main logic for module : #26 of 50 Telegram (actual: 44)
+14 Jun 2026 19:26:21,572  INFO StartLogger - Initializing main logic for module : #27 of 50 Slack (actual: 33)
+14 Jun 2026 19:26:21,572  INFO StartLogger - Initializing main logic for module : #29 of 50 Whatsapp (actual: 25)
+14 Jun 2026 19:26:21,572  INFO StartLogger - Initializing main logic for module : #28 of 50 Skype (actual: 48)
+14 Jun 2026 19:26:21,575  INFO StartLogger - Initializing main logic for module : #30 of 50 Viber (actual: 31)
+14 Jun 2026 19:26:21,671  INFO StartLogger - Initializing main logic for module : #31 of 50 RabbitMQ (actual: 47)
+14 Jun 2026 19:26:21,671  INFO StartLogger - Initializing main logic for module : #32 of 50 Email (actual: 19)
+14 Jun 2026 19:26:21,671  INFO StartLogger - Initializing main logic for module : #33 of 50 Icon (actual: 34)
+14 Jun 2026 19:26:21,671  INFO StartLogger - Initializing main logic for module : #34 of 50 QZTray (actual: 28)
+14 Jun 2026 19:26:21,674  INFO StartLogger - Initializing main logic for module : #36 of 50 FrappeGantt (actual: 35)
+14 Jun 2026 19:26:21,673  INFO StartLogger - Initializing main logic for module : #35 of 50 Word (actual: 8)
+14 Jun 2026 19:26:21,678  INFO StartLogger - Initializing main logic for module : #37 of 50 WebSocket (actual: 46)
+14 Jun 2026 19:26:21,688  INFO StartLogger - Initializing main logic for module : #38 of 50 Geo (actual: 30)
+14 Jun 2026 19:26:21,689  INFO StartLogger - Initializing main logic for module : #39 of 50 OpenCV (actual: 49)
+14 Jun 2026 19:26:21,689  INFO StartLogger - Initializing main logic for module : #40 of 50 JKanban (actual: 32)
+14 Jun 2026 19:26:21,689  INFO StartLogger - Initializing main logic for module : #41 of 50 Carousel (actual: 9)
+14 Jun 2026 19:26:21,690  INFO StartLogger - Initializing main logic for module : #42 of 50 Chart (actual: 42)
+14 Jun 2026 19:26:21,750  INFO StartLogger - Initializing main logic for module : #43 of 50 Security (actual: 20)
+14 Jun 2026 19:26:21,796  INFO StartLogger - Initializing main logic for module : #44 of 50 Service (actual: 21)
+14 Jun 2026 19:26:21,870  INFO StartLogger - Initializing main logic for module : #45 of 50 Eval (actual: 23)
+14 Jun 2026 19:26:21,870  INFO StartLogger - Initializing main logic for module : #47 of 50 SQLUtils (actual: 39)
+14 Jun 2026 19:26:21,871  INFO StartLogger - Initializing main logic for module : #48 of 50 Chat (actual: 41)
+14 Jun 2026 19:26:21,870  INFO StartLogger - Initializing main logic for module : #46 of 50 Profiler (actual: 22)
+14 Jun 2026 19:26:21,871  INFO StartLogger - Initializing main logic for module : #49 of 50 Scheduler (actual: 36)
+14 Jun 2026 19:26:21,921  INFO StartLogger - Initializing main logic for module : #50 of 50 Backup (actual: 37)
+14 Jun 2026 19:26:21,931  INFO StartLogger - Finalizing groups
+14 Jun 2026 19:26:21,931  INFO StartLogger - Finalizing classes
+14 Jun 2026 19:26:21,931  INFO StartLogger - Checking for duplicate elements
+14 Jun 2026 19:26:21,947  INFO StartLogger - Initializing class dialog forms
+14 Jun 2026 19:26:21,947  INFO StartLogger - Filling implicit cases
+14 Jun 2026 19:26:21,948  INFO StartLogger - Finalizing abstract actions
+14 Jun 2026 19:26:21,948  INFO StartLogger - Initializing abstract properties
+14 Jun 2026 19:26:21,996  INFO StartLogger - Checking abstract
+14 Jun 2026 19:26:21,997  INFO StartLogger - Initializing class aggr props
+14 Jun 2026 19:26:21,997  INFO StartLogger - Initializing fields for data and materialized properties
+14 Jun 2026 19:26:22,005  INFO StartLogger - Looking for recursions in abstract actions
+14 Jun 2026 19:26:22,127  INFO StartLogger - Finalizing navigator elements
+14 Jun 2026 19:26:22,129  INFO StartLogger - Setting up property policy
+14 Jun 2026 19:26:22,265  INFO StartLogger - Setting up drill-down
+14 Jun 2026 19:26:22,340  INFO StartLogger - Finalizing tables
+14 Jun 2026 19:26:22,353  INFO StartLogger - Initializing indices
+14 Jun 2026 19:26:22,376  INFO StartLogger - Initializing reflection events
+14 Jun 2026 19:26:22,385  INFO StartLogger - Setting up action policy
+14 Jun 2026 19:26:23,630  INFO StartLogger - Setting user logging for properties
+14 Jun 2026 19:26:23,678  INFO StartLogger - Setting user materialized for properties
+14 Jun 2026 19:26:23,687  INFO StartLogger - Setting user not null constraints for properties
+14 Jun 2026 19:26:23,721  INFO StartLogger - Disabling input list
+14 Jun 2026 19:26:23,734  INFO StartLogger - Setting user select for properties
+14 Jun 2026 19:26:23,761  INFO StartLogger - Setting up loggables
+14 Jun 2026 19:26:23,761  INFO StartLogger - Initializing class data indexes
+14 Jun 2026 19:26:23,761  INFO StartLogger - Finalizing forms
+14 Jun 2026 19:26:23,867  INFO StartLogger - Finalizing properties
+14 Jun 2026 19:26:23,949  INFO StartLogger - Synchronizing DB
+14 Jun 2026 19:26:24,046  INFO StartLogger - Checking indexes
+14 Jun 2026 19:26:24,053  INFO StartLogger - Applying migration script (0.0 -> 0.0)
+14 Jun 2026 19:26:24,116  INFO StartLogger - Creating tables
+14 Jun 2026 19:26:24,164  INFO StartLogger - Updating stats
+14 Jun 2026 19:26:24,183  INFO StartLogger - Adding indexes
+14 Jun 2026 19:26:24,184  INFO StartLogger - Packing tables
+14 Jun 2026 19:26:24,184  INFO StartLogger - Filling static objects ids
+14 Jun 2026 19:26:24,371  INFO StartLogger - Prereading form property events
+14 Jun 2026 19:26:24,590  INFO StartLogger - Initializing lazy properties
+14 Jun 2026 19:26:24,618  INFO StartLogger - Reading global events / materialized properties links
+14 Jun 2026 19:26:24,618  INFO StartLogger - Looking for recursions in abstract properties
+14 Jun 2026 19:26:25,319  INFO StartLogger - Building global events / materialized properties list
+14 Jun 2026 19:26:25,458  INFO StartLogger - Reading local events links
+14 Jun 2026 19:26:25,500  INFO StartLogger - Building local events list
+14 Jun 2026 19:26:25,529  INFO StartLogger - Writing static objects changes
+14 Jun 2026 19:26:25,553  INFO StartLogger - Adding static object with id 17667, sid DocumentManagement_Document, name Документ, image <PQWERJUQMASPRETQT/><GFDTRGDFSAFADXZW/>DocumentManagement_Document<PQWERJUQMASPRETQT/>
+14 Jun 2026 19:26:27,021  INFO StartLogger - Migrating reflection properties and actions
+14 Jun 2026 19:26:27,097  INFO StartLogger - Recalculating materializations
+14 Jun 2026 19:26:27,105  INFO StartLogger - Updating materialization stats 1 of 1: _auto_DocumentManagement_Document started
+14 Jun 2026 19:26:30,471  INFO StartLogger - Updating materialization stats 1 of 1: _auto_DocumentManagement_Document finished, 3366ms
+14 Jun 2026 19:26:30,611  INFO StartLogger - Initializing security manager
+14 Jun 2026 19:26:30,611  INFO StartLogger - Starting security manager
+14 Jun 2026 19:26:30,651  INFO StartLogger - Starting RMI manager
+14 Jun 2026 19:26:30,758  INFO StartLogger - Executing onInit action started
+14 Jun 2026 19:26:30,759  INFO StartLogger - Initializing actions' debugger
+14 Jun 2026 19:26:30,758  INFO StartLogger - Synchronizing icons
+14 Jun 2026 19:26:31,057  INFO StartLogger - Executing onInit action finished, 299ms
+14 Jun 2026 19:26:31,061  INFO StartLogger - Executing onStarted action started
+14 Jun 2026 19:26:31,724  INFO StartLogger - Prereading auto icons
+14 Jun 2026 19:26:36,721  INFO StartLogger - Prereading auto icons finished, 0ms
+14 Jun 2026 19:26:36,836  INFO SystemLogger - Setting hostname: null
+14 Jun 2026 19:26:36,850  INFO StartLogger - Starting Scheduler
+14 Jun 2026 19:26:36,900  INFO SystemLogger - Change current time snapshots to 2026-06-14T19:26:36.899711839, 2026-06-14T19:26:36.899819464Z
+14 Jun 2026 19:26:37,192  INFO StartLogger - Executing onStarted action finished, 6131ms
+14 Jun 2026 19:26:37,192  INFO StartLogger - Exporting RMI logics object (port: 7652) started
+14 Jun 2026 19:26:37,204  INFO StartLogger - Exporting RMI logics object (port: 7652) finished, 12ms
+14 Jun 2026 19:26:37,205  INFO SystemLogger - Binding ExternalHTTPServer
+14 Jun 2026 19:26:37,227  INFO SystemLogger - Binding WebSocketServer
+14 Jun 2026 19:26:37,238  INFO HttpServerLogger - RabbitMQServer: onStarted
+14 Jun 2026 19:26:37,247  INFO StartLogger - Reading modules hash
+14 Jun 2026 19:26:37,247  INFO StartLogger - Prereading caches for properties
+14 Jun 2026 19:26:37,247  INFO StartLogger - Prereading caches for properties finished, 0ms
+14 Jun 2026 19:26:37,252  INFO StartLogger - Comparing modulesHash: old f21b742c, new ebd5d88f
+14 Jun 2026 19:26:37,252  INFO StartLogger - Synchronizing actions started
+14 Jun 2026 19:26:37,252  INFO StartLogger - Synchronizing forms started
+14 Jun 2026 19:26:37,252  INFO StartLogger - Synchronizing group properties started
+14 Jun 2026 19:26:37,427  INFO StartLogger - Synchronizing group properties finished, 175ms
+14 Jun 2026 19:26:39,032  INFO StartLogger - Synchronizing forms finished, 1780ms
+14 Jun 2026 19:26:39,033  INFO StartLogger - Synchronizing group objects started
+14 Jun 2026 19:26:40,770  INFO StartLogger - Synchronizing group objects finished, 1737ms
+14 Jun 2026 19:26:40,778  INFO StartLogger - Migrating property draws started
+14 Jun 2026 19:26:40,783  INFO StartLogger - Migrating property draws finished, 5ms
+14 Jun 2026 19:26:40,785  INFO StartLogger - Synchronizing property draws started
+14 Jun 2026 19:27:00,610  INFO StartLogger - Synchronizing property draws finished, 19825ms
+14 Jun 2026 19:31:43,646  INFO StartLogger - Synchronizing actions finished, 306393ms
+14 Jun 2026 19:31:43,654  INFO StartLogger - Synchronizing properties started
+14 Jun 2026 19:32:58,790  INFO StartLogger - Synchronizing properties finished, 75136ms
+14 Jun 2026 19:32:58,799  INFO StartLogger - Synchronizing action parents started
+14 Jun 2026 19:32:58,799  INFO StartLogger - Synchronizing tables started
+14 Jun 2026 19:32:58,799  INFO StartLogger - Migrating navigator elements started
+14 Jun 2026 19:32:58,802  INFO StartLogger - Migrating navigator elements finished, 3ms
+14 Jun 2026 19:32:58,803  INFO StartLogger - Synchronizing navigator elements properties started
+14 Jun 2026 19:32:58,934  INFO StartLogger - Synchronizing navigator elements properties finished, 131ms
+14 Jun 2026 19:32:58,939  INFO StartLogger - Synchronizing navigator elements actions started
+14 Jun 2026 19:32:59,754  INFO StartLogger - Synchronizing action parents finished, 955ms
+14 Jun 2026 19:32:59,755  INFO StartLogger - Synchronizing property parents started
+14 Jun 2026 19:32:59,874  INFO StartLogger - Synchronizing tables finished, 1075ms
+14 Jun 2026 19:33:00,032  INFO StartLogger - Synchronizing property parents finished, 276ms
+14 Jun 2026 19:33:01,533  INFO StartLogger - Synchronizing navigator elements actions finished, 2594ms
+14 Jun 2026 19:33:01,534  INFO StartLogger - Synchronizing navigator element parents started
+14 Jun 2026 19:33:01,733  INFO StartLogger - Synchronizing navigator element parents finished, 199ms
+14 Jun 2026 19:33:01,734  INFO StartLogger - Prereading security policies
+14 Jun 2026 19:33:01,735  INFO StartLogger - Recalculating stats and materializations at the first start
+14 Jun 2026 19:33:01,739  INFO StartLogger - Writing modulesHash ebd5d88f started
+14 Jun 2026 19:33:01,754  INFO StartLogger - Writing modulesHash ebd5d88f finished, 15ms
+14 Jun 2026 19:33:02,483  INFO StartLogger - Cleaning obsolete caches started
+14 Jun 2026 19:33:02,497  INFO StartLogger - Cleaning obsolete caches finished, 14ms
+14 Jun 2026 19:33:02,498  INFO StartLogger - Executing onFinallyStarted started
+14 Jun 2026 19:33:02,510  INFO StartLogger - Executing onFinallyStarted finished, 12ms
+14 Jun 2026 19:33:02,510  INFO StartLogger - Logics instance has successfully started
+14 Jun 2026 19:33:02,516  INFO StartLogger - Desktop Client is available at:
+14 Jun 2026 19:33:02,516  INFO StartLogger - Java Web Start (with auto update, requires JDK): https://download.lsfusion.org/java/lsfusion-client-6.2.jnlp
+14 Jun 2026 19:33:02,516  INFO StartLogger - Server has successfully started in 404788 ms
+14 Jun 2026 19:50:50,063  INFO StartLogger - Executing shutdown hook
+14 Jun 2026 19:50:50,074  INFO StartLogger - Server is stopping...
+14 Jun 2026 19:50:50,079  INFO StartLogger - Logics instance is stopping...
+14 Jun 2026 19:50:50,091  INFO StartLogger - Stopping remote logics loader
+14 Jun 2026 19:50:50,131  INFO StartLogger - Server has stopped...
+14 Jun 2026 19:51:26,619  INFO StartLogger - Server is starting...
+14 Jun 2026 19:51:26,813  INFO StartLogger - Current version: 6.2 (373)
+14 Jun 2026 19:51:26,816  INFO StartLogger - Java version: 21.0.11
+14 Jun 2026 19:51:26,816  INFO StartLogger - Class path: .:./*:../server.jar
+14 Jun 2026 19:51:26,857  INFO StartLogger - JVM arguments: []
+14 Jun 2026 19:51:28,653  INFO StartLogger - Logics instance is starting...
+14 Jun 2026 19:51:28,712  INFO StartLogger - Initializing BusinessLogics
+14 Jun 2026 19:51:28,743  INFO StartLogger - Initializing string literals data
+14 Jun 2026 19:51:28,749  INFO StartLogger - Creating modules
+14 Jun 2026 19:51:28,744  INFO StartLogger - Initializing localizer
+14 Jun 2026 19:51:30,077  INFO StartLogger - Initializing dependencies
+14 Jun 2026 19:51:30,340  INFO StartLogger - Initializing modules order
+14 Jun 2026 19:51:30,350  INFO StartLogger - Initializing metacodes and classes
+14 Jun 2026 19:51:31,111  INFO StartLogger - Initializing object class
+14 Jun 2026 19:51:31,120  INFO StartLogger - Initializing tables
+14 Jun 2026 19:51:31,257  INFO StartLogger - Initializing class tables
+14 Jun 2026 19:51:31,347  INFO StartLogger - Initializing full tables with one key
+14 Jun 2026 19:51:31,349  INFO StartLogger - Initializing main logic
+14 Jun 2026 19:51:31,363  INFO StartLogger - Initializing main logic for module : #1 of 50 System (actual: 1)
+14 Jun 2026 19:51:32,251  INFO StartLogger - Initializing main logic for module : #2 of 50 Integration (actual: 40)
+14 Jun 2026 19:51:32,251  INFO StartLogger - Initializing main logic for module : #4 of 50 Com (actual: 43)
+14 Jun 2026 19:51:32,251  INFO StartLogger - Initializing main logic for module : #3 of 50 ProcessUtils (actual: 29)
+14 Jun 2026 19:51:32,262  INFO StartLogger - Initializing main logic for module : #5 of 50 Sound (actual: 27)
+14 Jun 2026 19:51:32,263  INFO StartLogger - Initializing main logic for module : #10 of 50 UserEvents (actual: 15)
+14 Jun 2026 19:51:32,262  INFO StartLogger - Initializing main logic for module : #7 of 50 DefaultData (actual: 12)
+14 Jun 2026 19:51:32,263  INFO StartLogger - Initializing main logic for module : #8 of 50 DocumentManagement (actual: 45)
+14 Jun 2026 19:51:32,263  INFO StartLogger - Initializing main logic for module : #9 of 50 Printer (actual: 10)
+14 Jun 2026 19:51:32,265  INFO StartLogger - Initializing main logic for module : #11 of 50 MasterData (actual: 7)
+14 Jun 2026 19:51:32,265  INFO StartLogger - Initializing main logic for module : #12 of 50 Image (actual: 11)
+14 Jun 2026 19:51:32,262  INFO StartLogger - Initializing main logic for module : #6 of 50 Time (actual: 2)
+14 Jun 2026 19:51:32,277  INFO StartLogger - Initializing main logic for module : #13 of 50 Numerator (actual: 13)
+14 Jun 2026 19:51:32,885  INFO StartLogger - Initializing main logic for module : #14 of 50 Utils (actual: 3)
+14 Jun 2026 19:51:33,100  INFO StartLogger - Initializing main logic for module : #15 of 50 Excel (actual: 18)
+14 Jun 2026 19:51:33,101  INFO StartLogger - Initializing main logic for module : #16 of 50 Authentication (actual: 4)
+14 Jun 2026 19:51:33,102  INFO StartLogger - Initializing main logic for module : #17 of 50 Schedule (actual: 50)
+14 Jun 2026 19:51:33,111  INFO StartLogger - Initializing main logic for module : #18 of 50 I18n (actual: 26)
+14 Jun 2026 19:51:33,111  INFO StartLogger - Initializing main logic for module : #19 of 50 Hierarchy (actual: 17)
+14 Jun 2026 19:51:33,416  INFO StartLogger - Initializing main logic for module : #20 of 50 Document (actual: 14)
+14 Jun 2026 19:51:33,417  INFO StartLogger - Initializing main logic for module : #23 of 50 ProcessMonitor (actual: 38)
+14 Jun 2026 19:51:33,416  INFO StartLogger - Initializing main logic for module : #22 of 50 Reflection (actual: 5)
+14 Jun 2026 19:51:33,416  INFO StartLogger - Initializing main logic for module : #21 of 50 Historizable (actual: 16)
+14 Jun 2026 19:51:33,644  INFO StartLogger - Initializing main logic for module : #24 of 50 SystemEvents (actual: 6)
+14 Jun 2026 19:51:33,644  INFO StartLogger - Initializing main logic for module : #25 of 50 Messenger (actual: 24)
+14 Jun 2026 19:51:33,660  INFO StartLogger - Initializing main logic for module : #26 of 50 Skype (actual: 48)
+14 Jun 2026 19:51:33,660  INFO StartLogger - Initializing main logic for module : #27 of 50 Viber (actual: 31)
+14 Jun 2026 19:51:33,686  INFO StartLogger - Initializing main logic for module : #28 of 50 Whatsapp (actual: 25)
+14 Jun 2026 19:51:33,686  INFO StartLogger - Initializing main logic for module : #29 of 50 Telegram (actual: 44)
+14 Jun 2026 19:51:33,689  INFO StartLogger - Initializing main logic for module : #30 of 50 Slack (actual: 33)
+14 Jun 2026 19:51:34,084  INFO StartLogger - Initializing main logic for module : #31 of 50 QZTray (actual: 28)
+14 Jun 2026 19:51:34,085  INFO StartLogger - Initializing main logic for module : #34 of 50 WebSocket (actual: 46)
+14 Jun 2026 19:51:34,085  INFO StartLogger - Initializing main logic for module : #32 of 50 Email (actual: 19)
+14 Jun 2026 19:51:34,085  INFO StartLogger - Initializing main logic for module : #33 of 50 Icon (actual: 34)
+14 Jun 2026 19:51:34,091  INFO StartLogger - Initializing main logic for module : #35 of 50 OpenCV (actual: 49)
+14 Jun 2026 19:51:34,094  INFO StartLogger - Initializing main logic for module : #36 of 50 Chart (actual: 42)
+14 Jun 2026 19:51:34,095  INFO StartLogger - Initializing main logic for module : #37 of 50 Carousel (actual: 9)
+14 Jun 2026 19:51:34,096  INFO StartLogger - Initializing main logic for module : #38 of 50 Word (actual: 8)
+14 Jun 2026 19:51:34,096  INFO StartLogger - Initializing main logic for module : #39 of 50 JKanban (actual: 32)
+14 Jun 2026 19:51:34,103  INFO StartLogger - Initializing main logic for module : #40 of 50 Geo (actual: 30)
+14 Jun 2026 19:51:34,110  INFO StartLogger - Initializing main logic for module : #41 of 50 RabbitMQ (actual: 47)
+14 Jun 2026 19:51:34,123  INFO StartLogger - Initializing main logic for module : #42 of 50 FrappeGantt (actual: 35)
+14 Jun 2026 19:51:34,320  INFO StartLogger - Initializing main logic for module : #43 of 50 Security (actual: 20)
+14 Jun 2026 19:51:34,430  INFO StartLogger - Initializing main logic for module : #44 of 50 Service (actual: 21)
+14 Jun 2026 19:51:34,610  INFO StartLogger - Initializing main logic for module : #45 of 50 Profiler (actual: 22)
+14 Jun 2026 19:51:34,612  INFO StartLogger - Initializing main logic for module : #46 of 50 Scheduler (actual: 36)
+14 Jun 2026 19:51:34,614  INFO StartLogger - Initializing main logic for module : #47 of 50 Eval (actual: 23)
+14 Jun 2026 19:51:34,615  INFO StartLogger - Initializing main logic for module : #48 of 50 Chat (actual: 41)
+14 Jun 2026 19:51:34,616  INFO StartLogger - Initializing main logic for module : #49 of 50 SQLUtils (actual: 39)
+14 Jun 2026 19:51:34,727  INFO StartLogger - Initializing main logic for module : #50 of 50 Backup (actual: 37)
+14 Jun 2026 19:51:34,752  INFO StartLogger - Finalizing groups
+14 Jun 2026 19:51:34,760  INFO StartLogger - Checking for duplicate elements
+14 Jun 2026 19:51:34,761  INFO StartLogger - Finalizing classes
+14 Jun 2026 19:51:34,820  INFO StartLogger - Filling implicit cases
+14 Jun 2026 19:51:34,821  INFO StartLogger - Initializing class dialog forms
+14 Jun 2026 19:51:34,823  INFO StartLogger - Initializing abstract properties
+14 Jun 2026 19:51:34,823  INFO StartLogger - Finalizing abstract actions
+14 Jun 2026 19:51:34,969  INFO StartLogger - Checking abstract
+14 Jun 2026 19:51:34,970  INFO StartLogger - Initializing fields for data and materialized properties
+14 Jun 2026 19:51:34,973  INFO StartLogger - Initializing class aggr props
+14 Jun 2026 19:51:34,977  INFO StartLogger - Looking for recursions in abstract actions
+14 Jun 2026 19:51:35,701  INFO StartLogger - Setting up drill-down
+14 Jun 2026 19:51:35,704  INFO StartLogger - Setting up property policy
+14 Jun 2026 19:51:35,702  INFO StartLogger - Finalizing navigator elements
+14 Jun 2026 19:51:35,760  INFO StartLogger - Finalizing tables
+14 Jun 2026 19:51:35,809  INFO StartLogger - Initializing indices
+14 Jun 2026 19:51:35,867  INFO StartLogger - Initializing reflection events
+14 Jun 2026 19:51:35,966  INFO StartLogger - Setting up action policy
+14 Jun 2026 19:51:37,420  INFO StartLogger - Setting user logging for properties
+14 Jun 2026 19:51:37,436  INFO StartLogger - Setting user materialized for properties
+14 Jun 2026 19:51:37,438  INFO StartLogger - Setting user not null constraints for properties
+14 Jun 2026 19:51:37,441  INFO StartLogger - Disabling input list
+14 Jun 2026 19:51:37,444  INFO StartLogger - Setting user select for properties
+14 Jun 2026 19:51:37,450  INFO StartLogger - Setting up loggables
+14 Jun 2026 19:51:37,450  INFO StartLogger - Initializing class data indexes
+14 Jun 2026 19:51:37,450  INFO StartLogger - Finalizing forms
+14 Jun 2026 19:51:37,475  INFO StartLogger - Finalizing properties
+14 Jun 2026 19:51:37,492  INFO StartLogger - Synchronizing DB
+14 Jun 2026 19:51:37,537  INFO StartLogger - Checking indexes
+14 Jun 2026 19:51:37,543  INFO StartLogger - Applying migration script (0.0 -> 0.0)
+14 Jun 2026 19:51:37,582  INFO StartLogger - Creating tables
+14 Jun 2026 19:51:37,585  INFO StartLogger - Updating stats
+14 Jun 2026 19:51:37,604  INFO StartLogger - Adding indexes
+14 Jun 2026 19:51:37,605  INFO StartLogger - Packing tables
+14 Jun 2026 19:51:37,605  INFO StartLogger - Filling static objects ids
+14 Jun 2026 19:51:37,697  INFO StartLogger - Prereading form property events
+14 Jun 2026 19:51:37,948  INFO StartLogger - Initializing lazy properties
+14 Jun 2026 19:51:38,053  INFO StartLogger - Looking for recursions in abstract properties
+14 Jun 2026 19:51:38,053  INFO StartLogger - Reading global events / materialized properties links
+14 Jun 2026 19:51:39,127  INFO StartLogger - Building global events / materialized properties list
+14 Jun 2026 19:51:39,213  INFO StartLogger - Reading local events links
+14 Jun 2026 19:51:39,236  INFO StartLogger - Building local events list
+14 Jun 2026 19:51:39,267  INFO StartLogger - Writing static objects changes
+14 Jun 2026 19:51:39,555  INFO StartLogger - Migrating reflection properties and actions
+14 Jun 2026 19:51:39,575  INFO StartLogger - Recalculating materializations
+14 Jun 2026 19:51:39,691  INFO StartLogger - Initializing security manager
+14 Jun 2026 19:51:39,692  INFO StartLogger - Starting security manager
+14 Jun 2026 19:51:39,727  INFO StartLogger - Starting RMI manager
+14 Jun 2026 19:51:39,752  INFO StartLogger - Synchronizing icons
+14 Jun 2026 19:51:39,753  INFO StartLogger - Executing onInit action started
+14 Jun 2026 19:51:39,753  INFO StartLogger - Initializing actions' debugger
+14 Jun 2026 19:51:39,895  INFO StartLogger - Executing onInit action finished, 142ms
+14 Jun 2026 19:51:39,896  INFO StartLogger - Executing onStarted action started
+14 Jun 2026 19:51:40,253  INFO StartLogger - Prereading auto icons
+14 Jun 2026 19:51:44,859  INFO StartLogger - Prereading auto icons finished, 1ms
+14 Jun 2026 19:51:45,021  INFO SystemLogger - Setting hostname: null
+14 Jun 2026 19:51:45,041  INFO StartLogger - Starting Scheduler
+14 Jun 2026 19:51:45,090  INFO SystemLogger - Change current time snapshots to 2026-06-14T19:51:45.089624551, 2026-06-14T19:51:45.089660801Z
+14 Jun 2026 19:51:45,318  INFO StartLogger - Executing onStarted action finished, 5422ms
+14 Jun 2026 19:51:45,319  INFO StartLogger - Exporting RMI logics object (port: 7652) started
+14 Jun 2026 19:51:45,326  INFO StartLogger - Exporting RMI logics object (port: 7652) finished, 7ms
+14 Jun 2026 19:51:45,326  INFO SystemLogger - Binding ExternalHTTPServer
+14 Jun 2026 19:51:45,344  INFO SystemLogger - Binding WebSocketServer
+14 Jun 2026 19:51:45,350  INFO HttpServerLogger - RabbitMQServer: onStarted
+14 Jun 2026 19:51:45,354  INFO StartLogger - Prereading caches for properties
+14 Jun 2026 19:51:45,355  INFO StartLogger - Prereading caches for properties finished, 0ms
+14 Jun 2026 19:51:45,356  INFO StartLogger - Reading modules hash
+14 Jun 2026 19:51:45,358  INFO StartLogger - Comparing modulesHash: old ebd5d88f, new ebd5d88f
+14 Jun 2026 19:51:45,362  INFO StartLogger - Synchronizing navigator element parents started
+14 Jun 2026 19:51:45,363  INFO StartLogger - Synchronizing navigator element parents finished, 1ms
+14 Jun 2026 19:51:45,363  INFO StartLogger - Prereading security policies
+14 Jun 2026 19:51:45,363  INFO StartLogger - Recalculating stats and materializations at the first start
+14 Jun 2026 19:51:45,368  INFO StartLogger - Writing modulesHash ebd5d88f started
+14 Jun 2026 19:51:45,381  INFO StartLogger - Writing modulesHash ebd5d88f finished, 14ms
+14 Jun 2026 19:51:46,205  INFO StartLogger - Cleaning obsolete caches started
+14 Jun 2026 19:51:46,223  INFO StartLogger - Cleaning obsolete caches finished, 18ms
+14 Jun 2026 19:51:46,224  INFO StartLogger - Executing onFinallyStarted started
+14 Jun 2026 19:51:46,249  INFO StartLogger - Executing onFinallyStarted finished, 25ms
+14 Jun 2026 19:51:46,250  INFO StartLogger - Logics instance has successfully started
+14 Jun 2026 19:51:46,251  INFO StartLogger - Desktop Client is available at:
+14 Jun 2026 19:51:46,252  INFO StartLogger - Java Web Start (with auto update, requires JDK): https://download.lsfusion.org/java/lsfusion-client-6.2.jnlp
+14 Jun 2026 19:51:46,252  INFO StartLogger - Server has successfully started in 20113 ms
+14 Jun 2026 19:57:03,957  INFO StartLogger - Executing shutdown hook
+14 Jun 2026 19:57:03,966  INFO StartLogger - Server is stopping...
+14 Jun 2026 19:57:03,966  INFO StartLogger - Logics instance is stopping...
+14 Jun 2026 19:57:03,973  INFO StartLogger - Stopping remote logics loader
+14 Jun 2026 19:57:03,999  INFO StartLogger - Server has stopped...
+14 Jun 2026 20:01:07,024  INFO StartLogger - Server is starting...
+14 Jun 2026 20:01:07,253  INFO StartLogger - Current version: 6.2 (373)
+14 Jun 2026 20:01:07,255  INFO StartLogger - Java version: 21.0.11
+14 Jun 2026 20:01:07,255  INFO StartLogger - Class path: .:./*:../server.jar
+14 Jun 2026 20:01:07,263  INFO StartLogger - JVM arguments: []
+14 Jun 2026 20:01:08,331  INFO StartLogger - Logics instance is starting...
+14 Jun 2026 20:01:08,347  INFO StartLogger - Initializing BusinessLogics
+14 Jun 2026 20:01:08,353  INFO StartLogger - Initializing string literals data
+14 Jun 2026 20:01:08,353  INFO StartLogger - Initializing localizer
+14 Jun 2026 20:01:08,353  INFO StartLogger - Creating modules
+14 Jun 2026 20:01:09,051  INFO StartLogger - Initializing dependencies
+14 Jun 2026 20:01:09,263  INFO StartLogger - Initializing modules order
+14 Jun 2026 20:01:09,266  INFO StartLogger - Initializing metacodes and classes
+14 Jun 2026 20:01:10,032  INFO StartLogger - Initializing object class
+14 Jun 2026 20:01:10,037  INFO StartLogger - Initializing tables
+14 Jun 2026 20:01:10,075  INFO StartLogger - Initializing class tables
+14 Jun 2026 20:01:10,121  INFO StartLogger - Initializing full tables with one key
+14 Jun 2026 20:01:10,122  INFO StartLogger - Initializing main logic
+14 Jun 2026 20:01:10,130  INFO StartLogger - Initializing main logic for module : #1 of 50 System (actual: 1)
+14 Jun 2026 20:01:10,685  INFO StartLogger - Initializing main logic for module : #2 of 50 Time (actual: 2)
+14 Jun 2026 20:01:10,686  INFO StartLogger - Initializing main logic for module : #5 of 50 DefaultData (actual: 12)
+14 Jun 2026 20:01:10,685  INFO StartLogger - Initializing main logic for module : #3 of 50 Com (actual: 43)
+14 Jun 2026 20:01:10,687  INFO StartLogger - Initializing main logic for module : #7 of 50 Image (actual: 11)
+14 Jun 2026 20:01:10,686  INFO StartLogger - Initializing main logic for module : #4 of 50 ProcessUtils (actual: 29)
+14 Jun 2026 20:01:10,687  INFO StartLogger - Initializing main logic for module : #8 of 50 DocumentManagement (actual: 45)
+14 Jun 2026 20:01:10,688  INFO StartLogger - Initializing main logic for module : #10 of 50 UserEvents (actual: 15)
+14 Jun 2026 20:01:10,686  INFO StartLogger - Initializing main logic for module : #6 of 50 Sound (actual: 27)
+14 Jun 2026 20:01:10,687  INFO StartLogger - Initializing main logic for module : #9 of 50 Printer (actual: 10)
+14 Jun 2026 20:01:10,693  INFO StartLogger - Initializing main logic for module : #11 of 50 MasterData (actual: 7)
+14 Jun 2026 20:01:10,696  INFO StartLogger - Initializing main logic for module : #13 of 50 Numerator (actual: 13)
+14 Jun 2026 20:01:10,693  INFO StartLogger - Initializing main logic for module : #12 of 50 Integration (actual: 40)
+14 Jun 2026 20:01:11,073  INFO StartLogger - Initializing main logic for module : #14 of 50 Utils (actual: 3)
+14 Jun 2026 20:01:11,164  INFO StartLogger - Initializing main logic for module : #15 of 50 Excel (actual: 18)
+14 Jun 2026 20:01:11,164  INFO StartLogger - Initializing main logic for module : #16 of 50 I18n (actual: 26)
+14 Jun 2026 20:01:11,165  INFO StartLogger - Initializing main logic for module : #19 of 50 Schedule (actual: 50)
+14 Jun 2026 20:01:11,164  INFO StartLogger - Initializing main logic for module : #18 of 50 Authentication (actual: 4)
+14 Jun 2026 20:01:11,164  INFO StartLogger - Initializing main logic for module : #17 of 50 Hierarchy (actual: 17)
+14 Jun 2026 20:01:11,298  INFO StartLogger - Initializing main logic for module : #20 of 50 ProcessMonitor (actual: 38)
+14 Jun 2026 20:01:11,298  INFO StartLogger - Initializing main logic for module : #22 of 50 Document (actual: 14)
+14 Jun 2026 20:01:11,298  INFO StartLogger - Initializing main logic for module : #21 of 50 Historizable (actual: 16)
+14 Jun 2026 20:01:11,298  INFO StartLogger - Initializing main logic for module : #23 of 50 Reflection (actual: 5)
+14 Jun 2026 20:01:11,383  INFO StartLogger - Initializing main logic for module : #24 of 50 Messenger (actual: 24)
+14 Jun 2026 20:01:11,383  INFO StartLogger - Initializing main logic for module : #25 of 50 SystemEvents (actual: 6)
+14 Jun 2026 20:01:11,390  INFO StartLogger - Initializing main logic for module : #26 of 50 Whatsapp (actual: 25)
+14 Jun 2026 20:01:11,391  INFO StartLogger - Initializing main logic for module : #27 of 50 Skype (actual: 48)
+14 Jun 2026 20:01:11,391  INFO StartLogger - Initializing main logic for module : #28 of 50 Telegram (actual: 44)
+14 Jun 2026 20:01:11,392  INFO StartLogger - Initializing main logic for module : #30 of 50 Viber (actual: 31)
+14 Jun 2026 20:01:11,391  INFO StartLogger - Initializing main logic for module : #29 of 50 Slack (actual: 33)
+14 Jun 2026 20:01:11,483  INFO StartLogger - Initializing main logic for module : #31 of 50 Email (actual: 19)
+14 Jun 2026 20:01:11,483  INFO StartLogger - Initializing main logic for module : #32 of 50 OpenCV (actual: 49)
+14 Jun 2026 20:01:11,483  INFO StartLogger - Initializing main logic for module : #33 of 50 RabbitMQ (actual: 47)
+14 Jun 2026 20:01:11,484  INFO StartLogger - Initializing main logic for module : #34 of 50 WebSocket (actual: 46)
+14 Jun 2026 20:01:11,484  INFO StartLogger - Initializing main logic for module : #36 of 50 JKanban (actual: 32)
+14 Jun 2026 20:01:11,484  INFO StartLogger - Initializing main logic for module : #35 of 50 Icon (actual: 34)
+14 Jun 2026 20:01:11,484  INFO StartLogger - Initializing main logic for module : #38 of 50 Geo (actual: 30)
+14 Jun 2026 20:01:11,487  INFO StartLogger - Initializing main logic for module : #39 of 50 QZTray (actual: 28)
+14 Jun 2026 20:01:11,484  INFO StartLogger - Initializing main logic for module : #37 of 50 Word (actual: 8)
+14 Jun 2026 20:01:11,489  INFO StartLogger - Initializing main logic for module : #40 of 50 Carousel (actual: 9)
+14 Jun 2026 20:01:11,495  INFO StartLogger - Initializing main logic for module : #42 of 50 Chart (actual: 42)
+14 Jun 2026 20:01:11,492  INFO StartLogger - Initializing main logic for module : #41 of 50 FrappeGantt (actual: 35)
+14 Jun 2026 20:01:11,563  INFO StartLogger - Initializing main logic for module : #43 of 50 Security (actual: 20)
+14 Jun 2026 20:01:11,678  INFO StartLogger - Initializing main logic for module : #44 of 50 Service (actual: 21)
+14 Jun 2026 20:01:11,754  INFO StartLogger - Initializing main logic for module : #45 of 50 Profiler (actual: 22)
+14 Jun 2026 20:01:11,754  INFO StartLogger - Initializing main logic for module : #47 of 50 Chat (actual: 41)
+14 Jun 2026 20:01:11,755  INFO StartLogger - Initializing main logic for module : #49 of 50 SQLUtils (actual: 39)
+14 Jun 2026 20:01:11,754  INFO StartLogger - Initializing main logic for module : #46 of 50 Eval (actual: 23)
+14 Jun 2026 20:01:11,755  INFO StartLogger - Initializing main logic for module : #48 of 50 Scheduler (actual: 36)
+14 Jun 2026 20:01:11,805  INFO StartLogger - Initializing main logic for module : #50 of 50 Backup (actual: 37)
+14 Jun 2026 20:01:11,814  INFO StartLogger - Finalizing groups
+14 Jun 2026 20:01:11,814  INFO StartLogger - Checking for duplicate elements
+14 Jun 2026 20:01:11,814  INFO StartLogger - Finalizing classes
+14 Jun 2026 20:01:11,826  INFO StartLogger - Filling implicit cases
+14 Jun 2026 20:01:11,827  INFO StartLogger - Initializing class dialog forms
+14 Jun 2026 20:01:11,827  INFO StartLogger - Initializing abstract properties
+14 Jun 2026 20:01:11,827  INFO StartLogger - Finalizing abstract actions
+14 Jun 2026 20:01:11,855  INFO StartLogger - Checking abstract
+14 Jun 2026 20:01:11,855  INFO StartLogger - Initializing class aggr props
+14 Jun 2026 20:01:11,855  INFO StartLogger - Initializing fields for data and materialized properties
+14 Jun 2026 20:01:11,855  INFO StartLogger - Looking for recursions in abstract actions
+14 Jun 2026 20:01:11,979  INFO StartLogger - Setting up drill-down
+14 Jun 2026 20:01:12,047  INFO StartLogger - Finalizing navigator elements
+14 Jun 2026 20:01:12,054  INFO StartLogger - Setting up property policy
+14 Jun 2026 20:01:12,082  INFO StartLogger - Initializing indices
+14 Jun 2026 20:01:12,082  INFO StartLogger - Finalizing tables
+14 Jun 2026 20:01:12,128  INFO StartLogger - Setting up action policy
+14 Jun 2026 20:01:12,134  INFO StartLogger - Initializing reflection events
+14 Jun 2026 20:01:14,940  INFO StartLogger - Setting user logging for properties
+14 Jun 2026 20:01:14,965  INFO StartLogger - Setting user materialized for properties
+14 Jun 2026 20:01:14,967  INFO StartLogger - Setting user not null constraints for properties
+14 Jun 2026 20:01:14,971  INFO StartLogger - Disabling input list
+14 Jun 2026 20:01:14,975  INFO StartLogger - Setting user select for properties
+14 Jun 2026 20:01:14,986  INFO StartLogger - Finalizing forms
+14 Jun 2026 20:01:14,986  INFO StartLogger - Initializing class data indexes
+14 Jun 2026 20:01:14,986  INFO StartLogger - Setting up loggables
+14 Jun 2026 20:01:15,055  INFO StartLogger - Finalizing properties
+14 Jun 2026 20:01:15,107  INFO StartLogger - Synchronizing DB
+14 Jun 2026 20:01:15,151  INFO StartLogger - Checking indexes
+14 Jun 2026 20:01:15,158  INFO StartLogger - Applying migration script (0.0 -> 0.0)
+14 Jun 2026 20:01:15,190  INFO StartLogger - Creating tables
+14 Jun 2026 20:01:15,193  INFO StartLogger - Updating stats
+14 Jun 2026 20:01:15,207  INFO StartLogger - Adding indexes
+14 Jun 2026 20:01:15,207  INFO StartLogger - Packing tables
+14 Jun 2026 20:01:15,207  INFO StartLogger - Filling static objects ids
+14 Jun 2026 20:01:15,309  INFO StartLogger - Prereading form property events
+14 Jun 2026 20:01:15,500  INFO StartLogger - Initializing lazy properties
+14 Jun 2026 20:01:15,537  INFO StartLogger - Looking for recursions in abstract properties
+14 Jun 2026 20:01:15,537  INFO StartLogger - Reading global events / materialized properties links
+14 Jun 2026 20:01:16,039  INFO StartLogger - Building global events / materialized properties list
+14 Jun 2026 20:01:16,079  INFO StartLogger - Reading local events links
+14 Jun 2026 20:01:16,094  INFO StartLogger - Building local events list
+14 Jun 2026 20:01:16,121  INFO StartLogger - Writing static objects changes
+14 Jun 2026 20:01:16,517  INFO StartLogger - Migrating reflection properties and actions
+14 Jun 2026 20:01:16,540  INFO StartLogger - Recalculating materializations
+14 Jun 2026 20:01:16,798  INFO StartLogger - Initializing security manager
+14 Jun 2026 20:01:16,799  INFO StartLogger - Starting security manager
+14 Jun 2026 20:01:16,849  INFO StartLogger - Starting RMI manager
+14 Jun 2026 20:01:17,136  INFO StartLogger - Executing onInit action started
+14 Jun 2026 20:01:17,137  INFO StartLogger - Initializing actions' debugger
+14 Jun 2026 20:01:17,136  INFO StartLogger - Synchronizing icons
+14 Jun 2026 20:01:17,502  INFO StartLogger - Executing onInit action finished, 366ms
+14 Jun 2026 20:01:17,504  INFO StartLogger - Executing onStarted action started
+14 Jun 2026 20:01:18,574  INFO StartLogger - Prereading auto icons
+14 Jun 2026 20:01:25,456  INFO StartLogger - Prereading auto icons finished, 0ms
+14 Jun 2026 20:01:25,882  INFO SystemLogger - Setting hostname: null
+14 Jun 2026 20:01:25,913  INFO StartLogger - Starting Scheduler
+14 Jun 2026 20:01:26,030  INFO SystemLogger - Change current time snapshots to 2026-06-14T20:01:26.029800500, 2026-06-14T20:01:26.029838125Z
+14 Jun 2026 20:01:26,580  INFO StartLogger - Executing onStarted action finished, 9076ms
+14 Jun 2026 20:01:26,583  INFO StartLogger - Exporting RMI logics object (port: 7652) started
+14 Jun 2026 20:01:26,604  INFO StartLogger - Exporting RMI logics object (port: 7652) finished, 21ms
+14 Jun 2026 20:01:26,606  INFO SystemLogger - Binding ExternalHTTPServer
+14 Jun 2026 20:01:26,635  INFO SystemLogger - Binding WebSocketServer
+14 Jun 2026 20:01:26,643  INFO HttpServerLogger - RabbitMQServer: onStarted
+14 Jun 2026 20:01:26,656  INFO StartLogger - Prereading caches for properties
+14 Jun 2026 20:01:26,657  INFO StartLogger - Prereading caches for properties finished, 0ms
+14 Jun 2026 20:01:26,658  INFO StartLogger - Reading modules hash
+14 Jun 2026 20:01:26,661  INFO StartLogger - Comparing modulesHash: old ebd5d88f, new ebd5d88f
+14 Jun 2026 20:01:26,662  INFO StartLogger - Synchronizing navigator element parents started
+14 Jun 2026 20:01:26,662  INFO StartLogger - Synchronizing navigator element parents finished, 0ms
+14 Jun 2026 20:01:26,663  INFO StartLogger - Prereading security policies
+14 Jun 2026 20:01:26,663  INFO StartLogger - Recalculating stats and materializations at the first start
+14 Jun 2026 20:01:26,684  INFO StartLogger - Writing modulesHash ebd5d88f started
+14 Jun 2026 20:01:26,777  INFO StartLogger - Writing modulesHash ebd5d88f finished, 93ms
+14 Jun 2026 20:01:31,087  INFO StartLogger - Cleaning obsolete caches started
+14 Jun 2026 20:01:31,571  INFO StartLogger - Cleaning obsolete caches finished, 484ms
+14 Jun 2026 20:01:31,591  INFO StartLogger - Executing onFinallyStarted started
+14 Jun 2026 20:01:31,929  INFO StartLogger - Executing onFinallyStarted finished, 338ms
+14 Jun 2026 20:01:31,929  INFO StartLogger - Logics instance has successfully started
+14 Jun 2026 20:01:31,939  INFO StartLogger - Desktop Client is available at:
+14 Jun 2026 20:01:31,940  INFO StartLogger - Java Web Start (with auto update, requires JDK): https://download.lsfusion.org/java/lsfusion-client-6.2.jnlp
+14 Jun 2026 20:01:31,941  INFO StartLogger - Server has successfully started in 25401 ms
+14 Jun 2026 20:02:07,377  INFO StartLogger - Executing shutdown hook
+14 Jun 2026 20:02:07,381  INFO StartLogger - Server is stopping...
+14 Jun 2026 20:02:07,382  INFO StartLogger - Logics instance is stopping...
+14 Jun 2026 20:02:07,387  INFO StartLogger - Stopping remote logics loader
+14 Jun 2026 20:02:07,442  INFO StartLogger - Server has stopped...
+14 Jun 2026 20:02:24,962  INFO StartLogger - Server is starting...
+14 Jun 2026 20:02:25,268  INFO StartLogger - Current version: 6.2 (373)
+14 Jun 2026 20:02:25,275  INFO StartLogger - Java version: 21.0.11
+14 Jun 2026 20:02:25,275  INFO StartLogger - Class path: .:./*:../server.jar
+14 Jun 2026 20:02:25,313  INFO StartLogger - JVM arguments: []
+14 Jun 2026 20:02:27,587  INFO StartLogger - Logics instance is starting...
+14 Jun 2026 20:02:27,635  INFO StartLogger - Initializing BusinessLogics
+14 Jun 2026 20:02:27,657  INFO StartLogger - Initializing string literals data
+14 Jun 2026 20:02:27,660  INFO StartLogger - Initializing localizer
+14 Jun 2026 20:02:27,664  INFO StartLogger - Creating modules
+14 Jun 2026 20:02:28,644  INFO StartLogger - Initializing dependencies
+14 Jun 2026 20:02:29,020  INFO StartLogger - Initializing modules order
+14 Jun 2026 20:02:29,023  INFO StartLogger - Initializing metacodes and classes
+14 Jun 2026 20:02:29,823  INFO StartLogger - Initializing object class
+14 Jun 2026 20:02:29,827  INFO StartLogger - Initializing tables
+14 Jun 2026 20:02:29,893  INFO StartLogger - Initializing class tables
+14 Jun 2026 20:02:30,003  INFO StartLogger - Initializing full tables with one key
+14 Jun 2026 20:02:30,005  INFO StartLogger - Initializing main logic
+14 Jun 2026 20:02:30,022  INFO StartLogger - Initializing main logic for module : #1 of 50 System (actual: 1)
+14 Jun 2026 20:02:30,716  INFO StartLogger - Initializing main logic for module : #2 of 50 Time (actual: 2)
+14 Jun 2026 20:02:30,716  INFO StartLogger - Initializing main logic for module : #4 of 50 DefaultData (actual: 12)
+14 Jun 2026 20:02:30,716  INFO StartLogger - Initializing main logic for module : #3 of 50 ProcessUtils (actual: 29)
+14 Jun 2026 20:02:30,718  INFO StartLogger - Initializing main logic for module : #6 of 50 Image (actual: 11)
+14 Jun 2026 20:02:30,718  INFO StartLogger - Initializing main logic for module : #5 of 50 Sound (actual: 27)
+14 Jun 2026 20:02:30,726  INFO StartLogger - Initializing main logic for module : #8 of 50 Com (actual: 43)
+14 Jun 2026 20:02:30,718  INFO StartLogger - Initializing main logic for module : #7 of 50 Printer (actual: 10)
+14 Jun 2026 20:02:30,729  INFO StartLogger - Initializing main logic for module : #9 of 50 UserEvents (actual: 15)
+14 Jun 2026 20:02:30,731  INFO StartLogger - Initializing main logic for module : #12 of 50 Integration (actual: 40)
+14 Jun 2026 20:02:30,729  INFO StartLogger - Initializing main logic for module : #10 of 50 DocumentManagement (actual: 45)
+14 Jun 2026 20:02:30,729  INFO StartLogger - Initializing main logic for module : #11 of 50 MasterData (actual: 7)
+14 Jun 2026 20:02:30,739  INFO StartLogger - Initializing main logic for module : #13 of 50 Numerator (actual: 13)
+14 Jun 2026 20:02:31,167  INFO StartLogger - Initializing main logic for module : #14 of 50 Utils (actual: 3)
+14 Jun 2026 20:02:31,217  INFO StartLogger - Initializing main logic for module : #15 of 50 Hierarchy (actual: 17)
+14 Jun 2026 20:02:31,217  INFO StartLogger - Initializing main logic for module : #16 of 50 Authentication (actual: 4)
+14 Jun 2026 20:02:31,221  INFO StartLogger - Initializing main logic for module : #17 of 50 I18n (actual: 26)
+14 Jun 2026 20:02:31,222  INFO StartLogger - Initializing main logic for module : #18 of 50 Excel (actual: 18)
+14 Jun 2026 20:02:31,225  INFO StartLogger - Initializing main logic for module : #19 of 50 Schedule (actual: 50)
+14 Jun 2026 20:02:31,408  INFO StartLogger - Initializing main logic for module : #20 of 50 Historizable (actual: 16)
+14 Jun 2026 20:02:31,408  INFO StartLogger - Initializing main logic for module : #22 of 50 Reflection (actual: 5)
+14 Jun 2026 20:02:31,408  INFO StartLogger - Initializing main logic for module : #21 of 50 ProcessMonitor (actual: 38)
+14 Jun 2026 20:02:31,408  INFO StartLogger - Initializing main logic for module : #23 of 50 Document (actual: 14)
+14 Jun 2026 20:02:31,499  INFO StartLogger - Initializing main logic for module : #24 of 50 Messenger (actual: 24)
+14 Jun 2026 20:02:31,499  INFO StartLogger - Initializing main logic for module : #25 of 50 SystemEvents (actual: 6)
+14 Jun 2026 20:02:31,524  INFO StartLogger - Initializing main logic for module : #26 of 50 Viber (actual: 31)
+14 Jun 2026 20:02:31,525  INFO StartLogger - Initializing main logic for module : #28 of 50 Telegram (actual: 44)
+14 Jun 2026 20:02:31,524  INFO StartLogger - Initializing main logic for module : #27 of 50 Whatsapp (actual: 25)
+14 Jun 2026 20:02:31,527  INFO StartLogger - Initializing main logic for module : #29 of 50 Skype (actual: 48)
+14 Jun 2026 20:02:31,530  INFO StartLogger - Initializing main logic for module : #30 of 50 Slack (actual: 33)
+14 Jun 2026 20:02:31,682  INFO StartLogger - Initializing main logic for module : #31 of 50 QZTray (actual: 28)
+14 Jun 2026 20:02:31,682  INFO StartLogger - Initializing main logic for module : #32 of 50 Carousel (actual: 9)
+14 Jun 2026 20:02:31,683  INFO StartLogger - Initializing main logic for module : #33 of 50 JKanban (actual: 32)
+14 Jun 2026 20:02:31,683  INFO StartLogger - Initializing main logic for module : #34 of 50 WebSocket (actual: 46)
+14 Jun 2026 20:02:31,683  INFO StartLogger - Initializing main logic for module : #35 of 50 OpenCV (actual: 49)
+14 Jun 2026 20:02:31,684  INFO StartLogger - Initializing main logic for module : #38 of 50 Icon (actual: 34)
+14 Jun 2026 20:02:31,684  INFO StartLogger - Initializing main logic for module : #37 of 50 Chart (actual: 42)
+14 Jun 2026 20:02:31,684  INFO StartLogger - Initializing main logic for module : #36 of 50 RabbitMQ (actual: 47)
+14 Jun 2026 20:02:31,684  INFO StartLogger - Initializing main logic for module : #39 of 50 Email (actual: 19)
+14 Jun 2026 20:02:31,684  INFO StartLogger - Initializing main logic for module : #40 of 50 Geo (actual: 30)
+14 Jun 2026 20:02:31,689  INFO StartLogger - Initializing main logic for module : #41 of 50 Word (actual: 8)
+14 Jun 2026 20:02:31,693  INFO StartLogger - Initializing main logic for module : #42 of 50 FrappeGantt (actual: 35)
+14 Jun 2026 20:02:31,782  INFO StartLogger - Initializing main logic for module : #43 of 50 Security (actual: 20)
+14 Jun 2026 20:02:31,848  INFO StartLogger - Initializing main logic for module : #44 of 50 Service (actual: 21)
+14 Jun 2026 20:02:31,940  INFO StartLogger - Initializing main logic for module : #45 of 50 Chat (actual: 41)
+14 Jun 2026 20:02:31,940  INFO StartLogger - Initializing main logic for module : #48 of 50 Scheduler (actual: 36)
+14 Jun 2026 20:02:31,940  INFO StartLogger - Initializing main logic for module : #47 of 50 Eval (actual: 23)
+14 Jun 2026 20:02:31,940  INFO StartLogger - Initializing main logic for module : #46 of 50 Profiler (actual: 22)
+14 Jun 2026 20:02:31,941  INFO StartLogger - Initializing main logic for module : #49 of 50 SQLUtils (actual: 39)
+14 Jun 2026 20:02:32,041  INFO StartLogger - Initializing main logic for module : #50 of 50 Backup (actual: 37)
+14 Jun 2026 20:02:32,251  INFO StartLogger - Finalizing groups
+14 Jun 2026 20:02:32,251  INFO StartLogger - Finalizing classes
+14 Jun 2026 20:02:32,251  INFO StartLogger - Checking for duplicate elements
+14 Jun 2026 20:02:32,271  INFO StartLogger - Initializing class dialog forms
+14 Jun 2026 20:02:32,271  INFO StartLogger - Filling implicit cases
+14 Jun 2026 20:02:32,272  INFO StartLogger - Finalizing abstract actions
+14 Jun 2026 20:02:32,272  INFO StartLogger - Initializing abstract properties
+14 Jun 2026 20:02:32,394  INFO StartLogger - Looking for recursions in abstract actions
+14 Jun 2026 20:02:32,417  INFO StartLogger - Checking abstract
+14 Jun 2026 20:02:32,419  INFO StartLogger - Initializing class aggr props
+14 Jun 2026 20:02:32,419  INFO StartLogger - Initializing fields for data and materialized properties
+14 Jun 2026 20:02:32,752  INFO StartLogger - Setting up property policy
+14 Jun 2026 20:02:32,754  INFO StartLogger - Setting up drill-down
+14 Jun 2026 20:02:32,878  INFO StartLogger - Initializing indices
+14 Jun 2026 20:02:32,879  INFO StartLogger - Finalizing tables
+14 Jun 2026 20:02:32,880  INFO StartLogger - Finalizing navigator elements
+14 Jun 2026 20:02:32,886  INFO StartLogger - Initializing reflection events
+14 Jun 2026 20:02:32,895  INFO StartLogger - Setting up action policy
+14 Jun 2026 20:02:33,965  INFO StartLogger - Setting user logging for properties
+14 Jun 2026 20:02:33,979  INFO StartLogger - Setting user materialized for properties
+14 Jun 2026 20:02:33,981  INFO StartLogger - Setting user not null constraints for properties
+14 Jun 2026 20:02:33,991  INFO StartLogger - Disabling input list
+14 Jun 2026 20:02:33,997  INFO StartLogger - Setting user select for properties
+14 Jun 2026 20:02:34,003  INFO StartLogger - Setting up loggables
+14 Jun 2026 20:02:34,003  INFO StartLogger - Finalizing forms
+14 Jun 2026 20:02:34,003  INFO StartLogger - Initializing class data indexes
+14 Jun 2026 20:02:34,026  INFO StartLogger - Finalizing properties
+14 Jun 2026 20:02:34,047  INFO StartLogger - Synchronizing DB
+14 Jun 2026 20:02:34,083  INFO StartLogger - Checking indexes
+14 Jun 2026 20:02:34,088  INFO StartLogger - Applying migration script (0.0 -> 0.0)
+14 Jun 2026 20:02:34,111  INFO StartLogger - Creating tables
+14 Jun 2026 20:02:34,114  INFO StartLogger - Updating stats
+14 Jun 2026 20:02:34,132  INFO StartLogger - Adding indexes
+14 Jun 2026 20:02:34,132  INFO StartLogger - Packing tables
+14 Jun 2026 20:02:34,133  INFO StartLogger - Filling static objects ids
+14 Jun 2026 20:02:34,224  INFO StartLogger - Prereading form property events
+14 Jun 2026 20:02:34,383  INFO StartLogger - Initializing lazy properties
+14 Jun 2026 20:02:34,424  INFO StartLogger - Reading global events / materialized properties links
+14 Jun 2026 20:02:34,424  INFO StartLogger - Looking for recursions in abstract properties
+14 Jun 2026 20:02:34,860  INFO StartLogger - Building global events / materialized properties list
+14 Jun 2026 20:02:34,886  INFO StartLogger - Reading local events links
+14 Jun 2026 20:02:34,901  INFO StartLogger - Building local events list
+14 Jun 2026 20:02:34,922  INFO StartLogger - Writing static objects changes
+14 Jun 2026 20:02:35,496  INFO StartLogger - Migrating reflection properties and actions
+14 Jun 2026 20:02:35,552  INFO StartLogger - Recalculating materializations
+14 Jun 2026 20:02:36,061  INFO StartLogger - Initializing security manager
+14 Jun 2026 20:02:36,061  INFO StartLogger - Starting security manager
+14 Jun 2026 20:02:36,201  INFO StartLogger - Starting RMI manager
+14 Jun 2026 20:02:36,284  INFO StartLogger - Executing onInit action started
+14 Jun 2026 20:02:36,284  INFO StartLogger - Initializing actions' debugger
+14 Jun 2026 20:02:36,284  INFO StartLogger - Synchronizing icons
+14 Jun 2026 20:02:37,586  INFO StartLogger - Executing onInit action finished, 1302ms
+14 Jun 2026 20:02:37,613  INFO StartLogger - Executing onStarted action started
+14 Jun 2026 20:02:39,873  INFO StartLogger - Prereading auto icons
+14 Jun 2026 20:02:45,286  INFO StartLogger - Prereading auto icons finished, 0ms
+14 Jun 2026 20:02:47,437  INFO SystemLogger - Setting hostname: null
+14 Jun 2026 20:02:47,485  INFO StartLogger - Starting Scheduler
+14 Jun 2026 20:02:47,673  INFO SystemLogger - Change current time snapshots to 2026-06-14T20:02:47.672761510, 2026-06-14T20:02:47.672852427Z
+14 Jun 2026 20:02:48,488  INFO StartLogger - Executing onStarted action finished, 10875ms
+14 Jun 2026 20:02:48,490  INFO StartLogger - Exporting RMI logics object (port: 7652) started
+14 Jun 2026 20:02:48,517  INFO StartLogger - Exporting RMI logics object (port: 7652) finished, 28ms
+14 Jun 2026 20:02:48,519  INFO SystemLogger - Binding ExternalHTTPServer
+14 Jun 2026 20:02:48,555  INFO SystemLogger - Binding WebSocketServer
+14 Jun 2026 20:02:48,561  INFO HttpServerLogger - RabbitMQServer: onStarted
+14 Jun 2026 20:02:48,569  INFO StartLogger - Reading modules hash
+14 Jun 2026 20:02:48,569  INFO StartLogger - Prereading caches for properties
+14 Jun 2026 20:02:48,572  INFO StartLogger - Prereading caches for properties finished, 0ms
+14 Jun 2026 20:02:48,572  INFO StartLogger - Comparing modulesHash: old ebd5d88f, new ebd5d88f
+14 Jun 2026 20:02:48,575  INFO StartLogger - Synchronizing navigator element parents started
+14 Jun 2026 20:02:48,575  INFO StartLogger - Synchronizing navigator element parents finished, 0ms
+14 Jun 2026 20:02:48,577  INFO StartLogger - Prereading security policies
+14 Jun 2026 20:02:48,577  INFO StartLogger - Recalculating stats and materializations at the first start
+14 Jun 2026 20:02:48,585  INFO StartLogger - Writing modulesHash ebd5d88f started
+14 Jun 2026 20:02:48,631  INFO StartLogger - Writing modulesHash ebd5d88f finished, 46ms
+14 Jun 2026 20:02:51,455  INFO StartLogger - Cleaning obsolete caches started
+14 Jun 2026 20:02:51,473  INFO StartLogger - Cleaning obsolete caches finished, 18ms
+14 Jun 2026 20:02:51,476  INFO StartLogger - Executing onFinallyStarted started
+14 Jun 2026 20:02:51,534  INFO StartLogger - Executing onFinallyStarted finished, 58ms
+14 Jun 2026 20:02:51,534  INFO StartLogger - Logics instance has successfully started
+14 Jun 2026 20:02:51,539  INFO StartLogger - Desktop Client is available at:
+14 Jun 2026 20:02:51,539  INFO StartLogger - Java Web Start (with auto update, requires JDK): https://download.lsfusion.org/java/lsfusion-client-6.2.jnlp
+14 Jun 2026 20:02:51,539  INFO StartLogger - Server has successfully started in 27368 ms
+14 Jun 2026 20:35:31,908  INFO SystemLogger - Change current time snapshots to 2026-06-14T20:35:31.889906093, 2026-06-14T20:35:31.890456760Z
+14 Jun 2026 21:05:31,910  INFO SystemLogger - Change current time snapshots to 2026-06-14T21:05:31.897517176, 2026-06-14T21:05:31.899878967Z

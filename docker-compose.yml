@@ -34,7 +34,17 @@ services:
       - DB_PASSWORD=doc_password
       - SHOW_CLIENT=true # <--- Включаем встроенный веб-интерфейс
     volumes:
-      - ./lsfusion-app/src:/var/lib/lsfusion/workspace
+      - ./lsfusion-app/src:/lsfusion
+
+  lsfusion-client:
+    image: lsfusion/client:6.2 # Явно фиксируем версию 6.2, как у твоего сервера в логах
+    container_name: doc_lsfusion_client
+    depends_on:
+      - lsfusion-app # Имя сервиса сервера приложений, который указан выше
+    ports:
+      - "8082:8080"  # Пробрасываем порт 8080 наружу для браузера
+    environment:
+      - APP_SERVER=lsfusion-app # Указываем клиенту, к какому контейнеру подключаться
 
   # 3. Spring Boot REST Proxy
   spring-boot-proxy:

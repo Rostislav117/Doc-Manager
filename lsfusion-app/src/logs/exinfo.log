@@ -1,0 +1,283 @@
+14 Jun 2026 19:26:22,378 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@360645045
+14 Jun 2026 19:26:23,949 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@406358588
+14 Jun 2026 19:26:23,956 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@360645045
+14 Jun 2026 19:26:24,201 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@1053832786
+14 Jun 2026 19:26:30,759 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@1370440924
+14 Jun 2026 19:26:30,759 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@704771461
+14 Jun 2026 19:26:31,063 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@1865133432
+14 Jun 2026 19:26:31,808 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@2129653693
+14 Jun 2026 19:26:31,810 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@278677897
+14 Jun 2026 19:26:31,810 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@47118547
+14 Jun 2026 19:26:31,828 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@907122189
+14 Jun 2026 19:26:31,810 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@327238973
+14 Jun 2026 19:26:36,896 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@1947198998
+14 Jun 2026 19:26:36,898 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@574312647
+14 Jun 2026 19:26:36,899 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@1908986370
+14 Jun 2026 19:26:36,899 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@1831879587
+14 Jun 2026 19:26:36,900 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@131086496
+14 Jun 2026 19:26:36,943 system - system - system  INFO ExInfoLogger - CLEAN TEMP TABLES : not used - 0, drop - 0, max  - 600, used / recently used - 6
+14 Jun 2026 19:26:37,205 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@704771461
+14 Jun 2026 19:26:37,205 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@1370440924
+14 Jun 2026 19:26:37,206 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@2129653693
+14 Jun 2026 19:26:37,206 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@907122189
+14 Jun 2026 19:26:37,205 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@327238973
+14 Jun 2026 19:26:37,206 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@1865133432
+14 Jun 2026 19:26:37,206 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@47118547
+14 Jun 2026 19:26:37,206 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@278677897
+14 Jun 2026 19:26:37,247 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@605812309
+14 Jun 2026 19:26:37,257 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@1030822268
+14 Jun 2026 19:26:37,265 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@146342114
+14 Jun 2026 19:26:37,279 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@367382676
+14 Jun 2026 19:26:39,046 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@581640644
+14 Jun 2026 19:26:40,779 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@1349037149
+14 Jun 2026 19:30:36,983 system - system - system  INFO ExInfoLogger - CLEAN TEMP TABLES : not used - 14, drop - 0, max  - 520, used / recently used - 18
+14 Jun 2026 19:32:58,803 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@575144993
+14 Jun 2026 19:32:58,894 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@987265560
+14 Jun 2026 19:33:02,483 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@146342114
+14 Jun 2026 19:33:02,483 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@575144993
+14 Jun 2026 19:33:02,483 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@987265560
+14 Jun 2026 19:33:02,483 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@605812309
+14 Jun 2026 19:33:02,483 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@1349037149
+14 Jun 2026 19:33:02,483 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@581640644
+14 Jun 2026 19:33:02,484 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@367382676
+14 Jun 2026 19:33:02,483 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@1030822268
+14 Jun 2026 19:33:02,510 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@406358588
+14 Jun 2026 19:34:36,914 system - system - system  INFO ExInfoLogger - CLEAN TEMP TABLES : not used - 0, drop - 0, max  - 240, used / recently used - 0
+14 Jun 2026 19:38:36,911 system - system - system  INFO ExInfoLogger - CLEAN TEMP TABLES : not used - 0, drop - 0, max  - 240, used / recently used - 0
+14 Jun 2026 19:42:36,906 system - system - system  INFO ExInfoLogger - CLEAN TEMP TABLES : not used - 0, drop - 0, max  - 240, used / recently used - 0
+14 Jun 2026 19:46:36,903 system - system - system  INFO ExInfoLogger - CLEAN TEMP TABLES : not used - 0, drop - 0, max  - 240, used / recently used - 0
+14 Jun 2026 19:50:36,913 system - system - system  INFO ExInfoLogger - CLEAN TEMP TABLES : not used - 0, drop - 0, max  - 240, used / recently used - 0
+14 Jun 2026 19:51:35,882 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@710687859
+14 Jun 2026 19:51:37,492 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@1599823012
+14 Jun 2026 19:51:37,493 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@710687859
+14 Jun 2026 19:51:39,263 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@712874817
+14 Jun 2026 19:51:39,753 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@1823084678
+14 Jun 2026 19:51:39,753 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@596945252
+14 Jun 2026 19:51:39,898 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@774463224
+14 Jun 2026 19:51:40,416 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@1494684821
+14 Jun 2026 19:51:40,416 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@1004138859
+14 Jun 2026 19:51:40,416 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@772721668
+14 Jun 2026 19:51:40,418 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@155006488
+14 Jun 2026 19:51:40,431 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@953301942
+14 Jun 2026 19:51:45,088 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@1022576386
+14 Jun 2026 19:51:45,088 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@1528572002
+14 Jun 2026 19:51:45,090 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@50718131
+14 Jun 2026 19:51:45,090 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@373702957
+14 Jun 2026 19:51:45,092 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@1908626449
+14 Jun 2026 19:51:45,119 system - system - system  INFO ExInfoLogger - CLEAN TEMP TABLES : not used - 0, drop - 0, max  - 600, used / recently used - 6
+14 Jun 2026 19:51:45,327 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@1823084678
+14 Jun 2026 19:51:45,327 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@772721668
+14 Jun 2026 19:51:45,327 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@1004138859
+14 Jun 2026 19:51:45,327 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@774463224
+14 Jun 2026 19:51:45,327 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@1494684821
+14 Jun 2026 19:51:45,327 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@596945252
+14 Jun 2026 19:51:45,327 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@155006488
+14 Jun 2026 19:51:45,327 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@953301942
+14 Jun 2026 19:51:45,356 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@270266176
+14 Jun 2026 19:51:45,364 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@517065403
+14 Jun 2026 19:51:45,368 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@2000095522
+14 Jun 2026 19:51:46,209 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@2000095522
+14 Jun 2026 19:51:46,209 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@270266176
+14 Jun 2026 19:51:46,209 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@517065403
+14 Jun 2026 19:51:46,250 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@1599823012
+14 Jun 2026 19:55:45,107 system - system - system  INFO ExInfoLogger - CLEAN TEMP TABLES : not used - 0, drop - 0, max  - 240, used / recently used - 0
+14 Jun 2026 20:01:12,135 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@87753374
+14 Jun 2026 20:01:15,107 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@1599823012
+14 Jun 2026 20:01:15,109 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@87753374
+14 Jun 2026 20:01:16,117 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@1562057770
+14 Jun 2026 20:01:17,140 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@1275157045
+14 Jun 2026 20:01:17,144 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@328242979
+14 Jun 2026 20:01:17,505 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@1216827278
+14 Jun 2026 20:01:18,791 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@1811946102
+14 Jun 2026 20:01:18,798 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@232361033
+14 Jun 2026 20:01:18,795 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@1560987282
+14 Jun 2026 20:01:18,791 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@1778097752
+14 Jun 2026 20:01:18,792 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@1623950029
+14 Jun 2026 20:01:26,023 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@1810115019
+14 Jun 2026 20:01:26,027 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@480160246
+14 Jun 2026 20:01:26,030 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@499930413
+14 Jun 2026 20:01:26,031 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@978856867
+14 Jun 2026 20:01:26,032 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@814363961
+14 Jun 2026 20:01:26,283 system - system - system  INFO ExInfoLogger - CLEAN TEMP TABLES : not used - 0, drop - 0, max  - 600, used / recently used - 6
+14 Jun 2026 20:01:26,607 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@1811946102
+14 Jun 2026 20:01:26,607 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@1216827278
+14 Jun 2026 20:01:26,607 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@232361033
+14 Jun 2026 20:01:26,607 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@1275157045
+14 Jun 2026 20:01:26,607 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@1623950029
+14 Jun 2026 20:01:26,607 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@1778097752
+14 Jun 2026 20:01:26,607 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@1560987282
+14 Jun 2026 20:01:26,607 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@328242979
+14 Jun 2026 20:01:26,658 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@1856678002
+14 Jun 2026 20:01:26,663 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@1312031865
+14 Jun 2026 20:01:26,664 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@228103961
+14 Jun 2026 20:01:26,684 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@924117114
+14 Jun 2026 20:01:31,078 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@1312031865
+14 Jun 2026 20:01:31,089 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@924117114
+14 Jun 2026 20:01:31,089 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@228103961
+14 Jun 2026 20:01:31,085 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@1856678002
+14 Jun 2026 20:01:31,929 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@1599823012
+14 Jun 2026 20:02:32,888 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@223078592
+14 Jun 2026 20:02:34,047 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@406358588
+14 Jun 2026 20:02:34,048 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@223078592
+14 Jun 2026 20:02:34,919 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@2000851008
+14 Jun 2026 20:02:36,285 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@1266001236
+14 Jun 2026 20:02:36,286 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@1503851655
+14 Jun 2026 20:02:37,613 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@1266679522
+14 Jun 2026 20:02:40,088 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@2061301130
+14 Jun 2026 20:02:40,091 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@2010698626
+14 Jun 2026 20:02:40,095 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@959916195
+14 Jun 2026 20:02:40,091 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@1604164028
+14 Jun 2026 20:02:40,107 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@257575316
+14 Jun 2026 20:02:47,665 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@1071701709
+14 Jun 2026 20:02:47,668 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@781092607
+14 Jun 2026 20:02:47,669 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@1266348406
+14 Jun 2026 20:02:47,668 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@569131419
+14 Jun 2026 20:02:47,673 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@1963983613
+14 Jun 2026 20:02:47,728 system - system - system  INFO ExInfoLogger - CLEAN TEMP TABLES : not used - 4, drop - 0, max  - 600, used / recently used - 6
+14 Jun 2026 20:02:48,520 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@257575316
+14 Jun 2026 20:02:48,520 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@2010698626
+14 Jun 2026 20:02:48,521 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@1503851655
+14 Jun 2026 20:02:48,521 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@2061301130
+14 Jun 2026 20:02:48,521 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@959916195
+14 Jun 2026 20:02:48,521 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@1604164028
+14 Jun 2026 20:02:48,521 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@1266679522
+14 Jun 2026 20:02:48,521 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@1266001236
+14 Jun 2026 20:02:48,569 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@748601822
+14 Jun 2026 20:02:48,577 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@1272301854
+14 Jun 2026 20:02:48,578 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@1706129764
+14 Jun 2026 20:02:48,585 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@881942303
+14 Jun 2026 20:02:51,455 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@881942303
+14 Jun 2026 20:02:51,455 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@1706129764
+14 Jun 2026 20:02:51,455 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@748601822
+14 Jun 2026 20:02:51,455 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@1272301854
+14 Jun 2026 20:02:51,534 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@406358588
+14 Jun 2026 20:05:06,722 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@1114930100
+14 Jun 2026 20:05:06,749 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@1281625969
+14 Jun 2026 20:05:13,627 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@1281625969
+14 Jun 2026 20:05:27,668 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@685638707
+14 Jun 2026 20:05:28,197 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@685638707
+14 Jun 2026 20:05:28,312 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@1391226046
+14 Jun 2026 20:05:28,536 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@1391226046
+14 Jun 2026 20:05:28,816 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@210382792
+14 Jun 2026 20:05:28,974 system - system - system  INFO ExInfoLogger - SQL SESSION OPEN SQL@897689255
+14 Jun 2026 20:05:29,120 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@897689255
+14 Jun 2026 20:05:42,008 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION OPEN SQL@532819543
+14 Jun 2026 20:05:42,129 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION CLOSE SQL@532819543
+14 Jun 2026 20:05:51,200 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION OPEN SQL@277169846
+14 Jun 2026 20:06:08,410 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION OPEN SQL@1920108674
+14 Jun 2026 20:06:08,459 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION CLOSE SQL@1920108674
+14 Jun 2026 20:06:10,190 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION OPEN SQL@1800357169
+14 Jun 2026 20:06:10,215 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION CLOSE SQL@1800357169
+14 Jun 2026 20:06:10,376 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION OPEN SQL@851596082
+14 Jun 2026 20:06:10,392 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION CLOSE SQL@851596082
+14 Jun 2026 20:06:10,743 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION OPEN SQL@327082566
+14 Jun 2026 20:06:10,763 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION CLOSE SQL@327082566
+14 Jun 2026 20:06:10,954 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION OPEN SQL@1725737150
+14 Jun 2026 20:06:10,966 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION CLOSE SQL@1725737150
+14 Jun 2026 20:06:11,670 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION OPEN SQL@497356545
+14 Jun 2026 20:06:11,687 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION CLOSE SQL@497356545
+14 Jun 2026 20:06:11,898 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION OPEN SQL@496456391
+14 Jun 2026 20:06:11,920 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION CLOSE SQL@496456391
+14 Jun 2026 20:06:14,949 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION OPEN SQL@1586172804
+14 Jun 2026 20:06:14,965 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION CLOSE SQL@1586172804
+14 Jun 2026 20:06:18,184 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION OPEN SQL@839583184
+14 Jun 2026 20:06:18,217 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION CLOSE SQL@839583184
+14 Jun 2026 20:06:18,431 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION OPEN SQL@1399912193
+14 Jun 2026 20:06:18,442 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION CLOSE SQL@1399912193
+14 Jun 2026 20:06:18,574 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION OPEN SQL@1101800787
+14 Jun 2026 20:06:18,581 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION CLOSE SQL@1101800787
+14 Jun 2026 20:06:18,590 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION OPEN SQL@1843687760
+14 Jun 2026 20:06:18,593 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION CLOSE SQL@1843687760
+14 Jun 2026 20:06:20,425 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION OPEN SQL@401534920
+14 Jun 2026 20:06:20,505 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION CLOSE SQL@401534920
+14 Jun 2026 20:06:20,689 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION OPEN SQL@393827059
+14 Jun 2026 20:06:20,711 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION CLOSE SQL@393827059
+14 Jun 2026 20:06:20,817 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION OPEN SQL@1047694771
+14 Jun 2026 20:06:20,822 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION CLOSE SQL@1047694771
+14 Jun 2026 20:06:20,968 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION OPEN SQL@328230922
+14 Jun 2026 20:06:20,974 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION CLOSE SQL@328230922
+14 Jun 2026 20:06:21,338 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION OPEN SQL@539124122
+14 Jun 2026 20:06:21,347 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION CLOSE SQL@539124122
+14 Jun 2026 20:06:21,508 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION OPEN SQL@522296826
+14 Jun 2026 20:06:21,516 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION CLOSE SQL@522296826
+14 Jun 2026 20:06:21,905 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION OPEN SQL@400173619
+14 Jun 2026 20:06:21,924 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION CLOSE SQL@400173619
+14 Jun 2026 20:06:22,147 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION OPEN SQL@717864384
+14 Jun 2026 20:06:22,162 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION CLOSE SQL@717864384
+14 Jun 2026 20:06:22,345 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION OPEN SQL@286827506
+14 Jun 2026 20:06:22,351 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION CLOSE SQL@286827506
+14 Jun 2026 20:06:22,496 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION OPEN SQL@793247433
+14 Jun 2026 20:06:22,508 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION CLOSE SQL@793247433
+14 Jun 2026 20:06:22,734 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION OPEN SQL@2078743191
+14 Jun 2026 20:06:22,748 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION CLOSE SQL@2078743191
+14 Jun 2026 20:06:23,366 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION OPEN SQL@870464311
+14 Jun 2026 20:06:23,375 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION CLOSE SQL@870464311
+14 Jun 2026 20:06:23,612 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION OPEN SQL@142154017
+14 Jun 2026 20:06:23,620 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION CLOSE SQL@142154017
+14 Jun 2026 20:06:23,795 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION OPEN SQL@685247464
+14 Jun 2026 20:06:23,830 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION CLOSE SQL@685247464
+14 Jun 2026 20:06:23,958 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION OPEN SQL@130131199
+14 Jun 2026 20:06:23,974 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION CLOSE SQL@130131199
+14 Jun 2026 20:06:24,120 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION OPEN SQL@936063543
+14 Jun 2026 20:06:24,128 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION CLOSE SQL@936063543
+14 Jun 2026 20:06:24,246 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION OPEN SQL@2019464305
+14 Jun 2026 20:06:24,252 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION CLOSE SQL@2019464305
+14 Jun 2026 20:06:24,912 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION OPEN SQL@158615683
+14 Jun 2026 20:06:24,930 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION CLOSE SQL@158615683
+14 Jun 2026 20:06:25,225 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION OPEN SQL@870868369
+14 Jun 2026 20:06:25,241 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION CLOSE SQL@870868369
+14 Jun 2026 20:06:25,387 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION OPEN SQL@141191021
+14 Jun 2026 20:06:25,395 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION CLOSE SQL@141191021
+14 Jun 2026 20:06:25,585 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION OPEN SQL@324478727
+14 Jun 2026 20:06:25,594 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION CLOSE SQL@324478727
+14 Jun 2026 20:06:25,747 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION OPEN SQL@1394777882
+14 Jun 2026 20:06:25,758 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION CLOSE SQL@1394777882
+14 Jun 2026 20:06:25,842 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION OPEN SQL@944581006
+14 Jun 2026 20:06:25,846 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION CLOSE SQL@944581006
+14 Jun 2026 20:06:47,675 system - system - system  INFO ExInfoLogger - CLEAN TEMP TABLES : not used - 0, drop - 0, max  - 360, used / recently used - 0
+14 Jun 2026 20:07:36,272 system - system - system  INFO ExInfoLogger - SQL SESSION CLOSE SQL@277169846
+14 Jun 2026 20:10:47,676 system - system - system  INFO ExInfoLogger - CLEAN TEMP TABLES : not used - 0, drop - 0, max  - 320, used / recently used - 0
+14 Jun 2026 20:14:47,678 system - system - system  INFO ExInfoLogger - CLEAN TEMP TABLES : not used - 0, drop - 0, max  - 320, used / recently used - 0
+14 Jun 2026 20:18:47,679 system - system - system  INFO ExInfoLogger - CLEAN TEMP TABLES : not used - 0, drop - 0, max  - 320, used / recently used - 0
+14 Jun 2026 20:22:47,680 system - system - system  INFO ExInfoLogger - CLEAN TEMP TABLES : not used - 0, drop - 0, max  - 320, used / recently used - 0
+14 Jun 2026 20:26:47,683 system - system - system  INFO ExInfoLogger - CLEAN TEMP TABLES : not used - 0, drop - 0, max  - 320, used / recently used - 0
+14 Jun 2026 20:33:31,893 system - system - system  INFO ExInfoLogger - CLEAN TEMP TABLES : not used - 0, drop - 0, max  - 320, used / recently used - 0
+14 Jun 2026 20:37:31,882 system - system - system  INFO ExInfoLogger - CLEAN TEMP TABLES : not used - 0, drop - 0, max  - 320, used / recently used - 0
+14 Jun 2026 20:41:31,881 system - system - system  INFO ExInfoLogger - CLEAN TEMP TABLES : not used - 0, drop - 0, max  - 320, used / recently used - 0
+14 Jun 2026 20:45:31,542 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION OPEN SQL@1712838345
+14 Jun 2026 20:45:31,603 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION CLOSE SQL@1712838345
+14 Jun 2026 20:45:31,910 system - system - system  INFO ExInfoLogger - CLEAN TEMP TABLES : not used - 14, drop - 0, max  - 320, used / recently used - 1
+14 Jun 2026 20:45:32,845 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION OPEN SQL@890387831
+14 Jun 2026 20:45:32,907 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION CLOSE SQL@890387831
+14 Jun 2026 20:45:32,919 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION OPEN SQL@953545659
+14 Jun 2026 20:45:32,937 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION CLOSE SQL@953545659
+14 Jun 2026 20:45:32,988 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION OPEN SQL@1034431426
+14 Jun 2026 20:45:33,000 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION CLOSE SQL@1034431426
+14 Jun 2026 20:45:33,466 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION OPEN SQL@794114414
+14 Jun 2026 20:45:33,483 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION CLOSE SQL@794114414
+14 Jun 2026 20:45:36,838 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION OPEN SQL@126330815
+14 Jun 2026 20:45:36,853 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION CLOSE SQL@126330815
+14 Jun 2026 20:45:41,297 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION OPEN SQL@1666179915
+14 Jun 2026 20:45:41,343 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION CLOSE SQL@1666179915
+14 Jun 2026 20:45:41,546 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION OPEN SQL@301827080
+14 Jun 2026 20:45:41,578 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION CLOSE SQL@301827080
+14 Jun 2026 20:45:41,705 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION OPEN SQL@1384894639
+14 Jun 2026 20:45:41,718 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION CLOSE SQL@1384894639
+14 Jun 2026 20:45:41,841 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION OPEN SQL@1825196314
+14 Jun 2026 20:45:41,853 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION CLOSE SQL@1825196314
+14 Jun 2026 20:45:42,062 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION OPEN SQL@1927610838
+14 Jun 2026 20:45:42,072 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION CLOSE SQL@1927610838
+14 Jun 2026 20:45:42,178 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION OPEN SQL@269078706
+14 Jun 2026 20:45:42,195 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION CLOSE SQL@269078706
+14 Jun 2026 20:45:42,440 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION OPEN SQL@1219978909
+14 Jun 2026 20:45:42,462 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION CLOSE SQL@1219978909
+14 Jun 2026 20:45:42,674 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION OPEN SQL@649423011
+14 Jun 2026 20:45:42,692 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION CLOSE SQL@649423011
+14 Jun 2026 20:45:42,822 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION OPEN SQL@325970902
+14 Jun 2026 20:45:42,835 admin - 192.168.65.1 - 192.168.65.1  INFO ExInfoLogger - SQL SESSION CLOSE SQL@325970902
+14 Jun 2026 20:49:31,886 system - system - system  INFO ExInfoLogger - CLEAN TEMP TABLES : not used - 0, drop - 0, max  - 320, used / recently used - 1
+14 Jun 2026 20:53:31,887 system - system - system  INFO ExInfoLogger - CLEAN TEMP TABLES : not used - 0, drop - 0, max  - 320, used / recently used - 1
+14 Jun 2026 20:57:31,884 system - system - system  INFO ExInfoLogger - CLEAN TEMP TABLES : not used - 0, drop - 0, max  - 320, used / recently used - 1
+14 Jun 2026 21:01:31,883 system - system - system  INFO ExInfoLogger - CLEAN TEMP TABLES : not used - 0, drop - 0, max  - 320, used / recently used - 1
+14 Jun 2026 21:05:31,901 system - system - system  INFO ExInfoLogger - CLEAN TEMP TABLES : not used - 0, drop - 0, max  - 320, used / recently used - 1
+14 Jun 2026 21:09:31,949 system - system - system  INFO ExInfoLogger - CLEAN TEMP TABLES : not used - 0, drop - 0, max  - 320, used / recently used - 1
